@@ -142,7 +142,7 @@ export default function WeeklyPrizeDrawTerms() {
             marginTop: '-0.5rem',
           }}
         >
-          Last updated: November 16, 2026
+          Last updated: December 13, 2026
         </p>
 
         <div
@@ -330,6 +330,11 @@ export default function WeeklyPrizeDrawTerms() {
           Making a purchase or payment will not increase a participant&apos;s
           chances of winning.
         </p>
+        <p>
+          Prize draw entries are never connected to viewing, clicking or
+          interacting with advertisements.
+        </p>
+
 
         <h2
           style={{
@@ -417,8 +422,7 @@ export default function WeeklyPrizeDrawTerms() {
         </p>
 
         <p>
-          Once a weekly winning entry has been selected and recorded, the draw
-          will not intentionally be redrawn merely to select a different winner.
+          Once a weekly winning entry has been selected and recorded, it will not be redrawn merely to select a different winner. A replacement winner may only be drawn in the circumstances set out in section 9.
         </p>
 
         <h2
@@ -441,17 +445,13 @@ export default function WeeklyPrizeDrawTerms() {
         </p>
 
         <p>
-          A selected entrant should respond within <strong>30 days</strong> of
+          A selected entrant should respond within <strong>7 days</strong> of
           the winner notification unless a shorter period is required by
           applicable law.
         </p>
 
         <p>
-          If the selected entrant cannot be contacted, does not respond within
-          the required period, is found to be ineligible or does not complete a
-          legally required verification step, Mind Sprint may select a
-          replacement winner from the remaining valid entries, subject to
-          applicable law.
+          If the selected entrant cannot be contacted, does not respond within 7 days of the winner notification, is found to be ineligible or does not complete a legally required verification step, a replacement winner may be drawn at random from the remaining valid entries for that week, subject to applicable law.
         </p>
 
         <h2
