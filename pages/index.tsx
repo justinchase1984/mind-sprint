@@ -1011,9 +1011,9 @@ export default function Home() {
             and some of the stranger facts in
             science. There is also a sports
             collection on the Olympics,
-            football, cricket, AFL and rugby,
-            tennis and golf, and Australian
-            sporting legends.
+            football, cricket, rugby,
+            tennis and golf, and sporting
+            legends from around the world.
           </p>
 
           <p

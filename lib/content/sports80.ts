@@ -178,9 +178,9 @@ export const SPORTS80_SECTIONS: SportsSection[] = [
         "explanation": "A bowler who takes wickets with three legal deliveries in a row has a hat-trick, a term that began in cricket and later spread to other sports. The wickets can be split across two overs, and they can even, in rare cases, be split across two matches."
       },
       {
-        "question": "What is the name of Australia's domestic first-class cricket competition?",
-        "answer": "The Sheffield Shield",
-        "explanation": "The Shield is contested by the six state teams and has been played, under that name, since the 1892–93 season, after Lord Sheffield donated the trophy. It remains the main pathway to Test cricket in Australia and is usually played over four-day matches."
+        "question": "Which country won the first men's T20 World Cup, held in South Africa in 2007?",
+        "answer": "India",
+        "explanation": "India beat Pakistan by five runs in a tense final in Johannesburg, and the win helped spark the boom in T20 leagues that followed."
       },
       {
         "question": "Which London ground is often called the home of cricket?",
@@ -195,45 +195,15 @@ export const SPORTS80_SECTIONS: SportsSection[] = [
     ]
   },
   {
-    "id": "afl-rugby",
-    "title": "AFL and Rugby",
+    "id": "rugby",
+    "title": "Rugby Union and League",
     "emoji": "🏉",
-    "intro": "This round stays close to home: Australian rules, rugby union and rugby league. The questions are about the shape of the games and a few names that belong in any Australian sporting quiz.",
+    "intro": "Rugby is played from Buenos Aires to Tokyo, and both codes have a long record of firsts, trophies and traditions. This round covers the shape of the game, its big tournaments and a few moments everyone remembers.",
     "questions": [
       {
-        "question": "How many players from each team are on the field in an Australian rules football match?",
-        "answer": "18",
-        "explanation": "Each side fields 18 players at a time, with a small group of interchange players available on the bench. The 18 are usually set out in lines of forwards, midfielders and defenders, though the modern game is far more fluid than that sounds."
-      },
-      {
-        "question": "In Australian rules football, what is a score of one point called?",
-        "answer": "A behind",
-        "explanation": "A behind is scored when the ball is touched through the two tall goal posts, or when it goes through the shorter behind posts on either side. A goal, kicked cleanly through the two tall posts, is worth six points, so a typical scoreline is written as goals.behinds and then the total."
-      },
-      {
-        "question": "What is the name of the medal awarded each year to the best and fairest player in the AFL home-and-away season?",
-        "answer": "The Brownlow Medal",
-        "explanation": "The Brownlow is decided by the umpires, who award 3, 2 and 1 votes after every home-and-away match. It is named after Charles Brownlow, an administrator at Geelong, and it has been presented since 1924. Players who have been suspended during the season have, in many years, been ineligible to win it."
-      },
-      {
-        "question": "In Australian rules, a player who cleanly catches a kicked ball that has travelled at least 15 metres may call a what?",
-        "answer": "A mark",
-        "explanation": "A mark entitles the player to a free kick, unchallenged, from the spot of the catch. The 15-metre minimum, and the requirement that the ball be kicked rather than handballed, are part of the rule, and a spectacular high mark is one of the game's great sights."
-      },
-      {
-        "question": "In which year did the Victorian Football League officially become the Australian Football League?",
-        "answer": "1990",
-        "explanation": "The VFL had already admitted clubs from outside Victoria — including the Sydney Swans, the Brisbane Bears and the West Coast Eagles — during the 1980s. The change of name in 1990 recognised that the competition had become a national league."
-      },
-      {
-        "question": "Which Victorian cricketer and footballer is often credited with helping to invent Australian rules football in the late 1850s?",
-        "answer": "Tom Wills",
-        "explanation": "Wills was a talented cricketer who, in 1858, called for a 'foot-ball club' with a code of laws, and he helped draw up rules used in Melbourne the following year. How much he borrowed from Aboriginal games, English school football and his own invention is still discussed, but his name is at the start of the story."
-      },
-      {
-        "question": "What medal is awarded to the best player on the ground in the AFL Grand Final?",
-        "answer": "The Norm Smith Medal",
-        "explanation": "The medal has been awarded since 1979 and is named after Norm Smith, who played for and later coached Melbourne. A panel of experts chooses the winner after the match, and it is possible, though unusual, for a player from the losing side to receive it."
+        "question": "Which English school gives its name to rugby football, where a boy is said to have picked up the ball and run with it in 1823?",
+        "answer": "Rugby School",
+        "explanation": "The story of a schoolboy running with the ball is probably more legend than fact, but rules for the handling game were written down at Rugby School in 1845, and the name stuck."
       },
       {
         "question": "How many players from each team start a rugby union match on the field?",
@@ -241,14 +211,44 @@ export const SPORTS80_SECTIONS: SportsSection[] = [
         "explanation": "A rugby union side is made up of eight forwards and seven backs. Rugby league, by contrast, fields 13 players, which is one of the easiest ways to tell the two codes apart if you are watching a game for the first time."
       },
       {
+        "question": "In rugby, what is the set piece called where the ball is thrown in from the touchline between two lines of players?",
+        "answer": "A lineout",
+        "explanation": "Teammates often lift the jumper to catch the throw. Lineouts restart play after the ball has gone out of play over the touchline."
+      },
+      {
+        "question": "What is the name of the trophy awarded to the winner of the men's Rugby World Cup?",
+        "answer": "The Webb Ellis Cup",
+        "explanation": "It is named after William Webb Ellis, the schoolboy linked to the legend of rugby's invention, and has been presented since the first tournament in 1987."
+      },
+      {
         "question": "The first Rugby World Cup, co-hosted by Australia and New Zealand in 1987, was won by which famous team in black?",
         "answer": "The All Blacks",
         "explanation": "The All Blacks are New Zealand's national rugby union team, named for their all-black kit, and they have long been one of the game's strongest sides. They beat France in the 1987 final at Eden Park, and they have won the tournament again in later years."
       },
       {
-        "question": "The State of Origin series is an interstate rugby league contest between New South Wales and which other Australian state?",
-        "answer": "Queensland",
-        "explanation": "State of Origin began in 1980 and is usually a best-of-three series, played in mid-year, with players representing the state in which they first played senior rugby league. It is one of the fiercest rivalries in Australian sport, and it regularly draws huge television audiences."
+        "question": "Which country won the 1995 Rugby World Cup on home soil, with Nelson Mandela presenting the trophy?",
+        "answer": "South Africa",
+        "explanation": "Mandela wore a Springbok jersey to hand the cup to captain François Pienaar, a moment seen as a symbol of a nation coming together after apartheid."
+      },
+      {
+        "question": "Which annual rugby union championship is contested by England, France, Ireland, Italy, Scotland and Wales?",
+        "answer": "The Six Nations",
+        "explanation": "The tournament began as the Home Nations Championship in 1883, became the Five Nations when France joined, and grew to six when Italy joined in 2000."
+      },
+      {
+        "question": "What is the name of the traditional Māori challenge performed by New Zealand's national rugby team before matches?",
+        "answer": "The haka",
+        "explanation": "The All Blacks most often perform 'Ka Mate', a haka composed in the early 19th century by the Ngāti Toa chief Te Rauparaha."
+      },
+      {
+        "question": "Which country's national rugby union team is nicknamed the Pumas?",
+        "answer": "Argentina",
+        "explanation": "The nickname came from a journalist's mistake on a 1965 tour of South Africa: the jaguar on the team badge was taken for a puma."
+      },
+      {
+        "question": "Which team won the first Rugby League World Cup, held in France in 1954?",
+        "answer": "Great Britain",
+        "explanation": "Great Britain beat hosts France in the final in Paris. The tournament was the first world cup in either code of rugby."
       }
     ]
   },
@@ -369,10 +369,10 @@ export const SPORTS80_SECTIONS: SportsSection[] = [
     ]
   },
   {
-    "id": "australian-legends",
-    "title": "Australian Sporting Legends",
+    "id": "sporting-legends",
+    "title": "Sporting Legends",
     "emoji": "⭐",
-    "intro": "Australia has produced more than its share of sporting greats, from Bradman and Laver to Freeman and Bradbury. The ten below are finished stories: careers, medals and moments that are already part of the record.",
+    "intro": "Every sport has a few names that outgrow it. The ten below come from five continents, and their careers are finished stories or records already in the book.",
     "questions": [
       {
         "question": "What was Don Bradman's Test batting average, famously just short of 100?",
@@ -380,49 +380,49 @@ export const SPORTS80_SECTIONS: SportsSection[] = [
         "explanation": "Bradman needed only four runs in his final Test innings, at The Oval in 1948, to finish with an average of 100. He was out second ball for a duck, and the average settled at 99.94, a figure that has become one of the most famous in all sport."
       },
       {
-        "question": "Which Australian tennis player is the only person to have won a calendar-year Grand Slam twice, in 1962 and 1969?",
+        "question": "Which tennis player is the only person to have won a calendar-year Grand Slam twice, in 1962 and 1969?",
         "answer": "Rod Laver",
         "explanation": "Laver's first calendar Slam came as an amateur in 1962, and his second in 1969, after the start of the Open Era. No other player, man or woman, has won all four majors in a calendar year more than once, and no man has done it in the Open Era besides Laver."
       },
       {
-        "question": "Which Australian athlete won the women's 400 metres at the Sydney 2000 Olympics, having also lit the Olympic cauldron at the opening ceremony?",
-        "answer": "Cathy Freeman",
-        "explanation": "Freeman ran the final in a suit that became one of the images of the Games, and she won in 49.11 seconds. She was the first Indigenous Australian to win an individual Olympic gold in athletics, and the victory, in front of a home crowd, is still widely remembered."
+        "question": "Which Finnish runner, nicknamed the 'Flying Finn', won nine Olympic gold medals in the 1920s?",
+        "answer": "Paavo Nurmi",
+        "explanation": "Nurmi trained with a stopwatch in hand and won golds at three Games, from 1920 to 1928, in races from 1,500 metres to 10,000 metres and cross-country."
       },
       {
-        "question": "Which Australian swimmer won the 100 metres freestyle at three successive Olympics, in 1956, 1960 and 1964?",
-        "answer": "Dawn Fraser",
-        "explanation": "Fraser is one of the few swimmers to have won the same Olympic event three times in a row. She also collected gold in the 4 × 100 metres freestyle relay in 1956 and 1960, and she later became one of Australia's most recognisable sporting figures."
+        "question": "Which Ethiopian runner won the 1960 Olympic marathon in Rome running barefoot?",
+        "answer": "Abebe Bikila",
+        "explanation": "Bikila became the first Black African to win Olympic gold and won the marathon again in Tokyo in 1964, this time wearing shoes."
       },
       {
-        "question": "Which Australian swimmer, nicknamed the Thorpedo, won five Olympic gold medals?",
-        "answer": "Ian Thorpe",
-        "explanation": "Thorpe burst onto the scene as a teenager and dominated the freestyle events at the 2000 Sydney Olympics and the 2004 Athens Games. His five golds, three of them in world-record swims in Sydney, made him one of Australia's most successful Olympians."
+        "question": "Which tennis player holds the record of nine Wimbledon women's singles titles?",
+        "answer": "Martina Navratilova",
+        "explanation": "Born in Czechoslovakia, Navratilova won the title six years in a row from 1982 to 1987 and for the ninth time in 1990."
       },
       {
-        "question": "Which Indigenous Australian tennis player won Wimbledon in 1971 and again in 1980?",
-        "answer": "Evonne Goolagong Cawley",
-        "explanation": "Goolagong Cawley also won four Australian Opens and a French Open, and she was a graceful, popular champion on tour in the 1970s. The 1980 Wimbledon title came after she had become a mother, and she remains one of the country's greatest tennis players."
+        "question": "Which Brazilian driver won the Formula 1 world championship in 1988, 1990 and 1991?",
+        "answer": "Ayrton Senna",
+        "explanation": "Senna was famous for his speed in qualifying and in the wet. He died after a crash at the 1994 San Marino Grand Prix."
       },
       {
-        "question": "Which Australian leg-spinner famously bowled Mike Gatting with the 'Ball of the Century' in 1993?",
-        "answer": "Shane Warne",
-        "explanation": "It was the first ball of Warne's Ashes career, at Old Trafford, and it drifted, pitched outside leg stump and spun back to clip the off bail. Warne went on to take 708 Test wickets and to become, for many people, the greatest wrist-spinner the game has seen."
+        "question": "Which German driver won seven Formula 1 world championships, the first of them in 1994?",
+        "answer": "Michael Schumacher",
+        "explanation": "Five of his titles came in a row with Ferrari, from 2000 to 2004, and his record of seven was later matched by Lewis Hamilton."
       },
       {
-        "question": "Which Australian racing driver won the Formula 1 world championship in 1966 in a car built by his own team?",
-        "answer": "Jack Brabham",
-        "explanation": "Sir Jack Brabham had already won titles in 1959 and 1960. In 1966 he became the only driver so far to win the championship in a car bearing his own name, a Brabham-Repco, and he remains one of the central figures in Australia's motor-racing history."
+        "question": "Which Indian batter became the first player to score 100 international centuries?",
+        "answer": "Sachin Tendulkar",
+        "explanation": "Tendulkar reached the milestone in 2012, across Tests and one-day internationals, after a career that began when he was 16."
       },
       {
-        "question": "Which Australian became the first Winter Olympic gold medallist from the Southern Hemisphere, in short-track speed skating at Salt Lake City in 2002?",
-        "answer": "Steven Bradbury",
-        "explanation": "Bradbury reached the 1,000 metres final after other skaters were disqualified or fell in the earlier rounds. In the final he was well behind until the four leaders crashed on the last corner, and he skated through to win gold, a story still told whenever underdogs are discussed."
+        "question": "Which Kenyan runner became the first person to cover the marathon distance in under two hours, in a special event in Vienna in 2019?",
+        "answer": "Eliud Kipchoge",
+        "explanation": "He ran 1:59:40 with rotating pacemakers, so the time is not an official record, but it broke a barrier many thought impossible."
       },
       {
-        "question": "Which champion New Zealand-bred racehorse, a hero of the Depression years, won the 1930 Melbourne Cup and is now preserved at Melbourne Museum?",
-        "answer": "Phar Lap",
-        "explanation": "Phar Lap won 37 of his 51 races and became a public favourite at a time when Australia was in economic hardship. He died in California in 1932, in circumstances that have never been fully settled. His hide is on display at Melbourne Museum, and his heart is held by the National Museum of Australia in Canberra."
+        "question": "Which American gymnast has won more combined Olympic and World Championship medals than any other gymnast?",
+        "answer": "Simone Biles",
+        "explanation": "Biles has several moves named after her in the official code of points, including skills on vault, floor and beam."
       }
     ]
   },

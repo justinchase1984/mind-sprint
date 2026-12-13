@@ -198,7 +198,7 @@ export default function ScienceTriviaQuestionsPage() {
               color: '#777',
             }}
           >
-            By the Mind Sprint team ·
+            By Mind Sprint ·
             Updated November 2026
           </p>
         </section>
@@ -288,7 +288,7 @@ export default function ScienceTriviaQuestionsPage() {
         {/* How to use */}
         <section style={textColumn}>
           <h2>
-            How to Use These Questions
+            Getting the Most From These Questions
           </h2>
 
           <ul
@@ -299,42 +299,29 @@ export default function ScienceTriviaQuestionsPage() {
             }}
           >
             <li style={{ marginBottom: '0.75rem' }}>
-              <strong>Quiz nights:</strong>{' '}
-              each themed round has ten
-              questions, which suits a
-              standard pub-quiz round. Read
-              the explanation aloud after
-              revealing each answer. It
-              settles arguments and keeps
-              the table talking.
+              <strong>Revision:</strong>{' '}
+              cover the answer, say
+              yours out loud, then read
+              the explanation to check
+              you know why it is right,
+              not just what it is.
             </li>
 
             <li style={{ marginBottom: '0.75rem' }}>
-              <strong>Classrooms:</strong>{' '}
-              the rounds work well as lesson
-              warm-ups or as a way to close
-              a unit on a science topic. The
-              explanations give students a
-              starting point for further
-              looking-up, without pretending
-              to be a textbook.
-            </li>
-
-            <li style={{ marginBottom: '0.75rem' }}>
-              <strong>Family and road trips:</strong>{' '}
-              pick a round, take turns asking,
-              and award a bonus point to anyone
-              who can add an extra fact about
-              the answer.
+              <strong>Science club or classroom:</strong>{' '}
+              use a round as a warm-up
+              and ask everyone to find
+              one extra fact about the
+              answer.
             </li>
 
             <li>
-              <strong>Solo practice:</strong>{' '}
-              cover the answer, commit to a
-              guess, then check. Committing
-              to an answer before you look
-              helps the fact stick far better
-              than simply reading.
+              <strong>Mixed ages:</strong>{' '}
+              let younger players take
+              the space and animal
+              rounds while older players
+              tackle chemistry and
+              physics.
             </li>
           </ul>
         </section>
