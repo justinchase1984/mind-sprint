@@ -827,37 +827,15 @@ export default function Home() {
             }}
           >
             <li>
-              Start Challenge 1 and
-              answer 10 quick
-              multiple-choice
-              questions.
+              Pick a challenge and answer quick multiple-choice questions, one at a time.
             </li>
 
             <li>
-              Get instant feedback and
-              see a short
-              &quot;Did You
-              Know?&quot; fact after
-              each answer.
+              Get instant feedback and a short &quot;Did You Know?&quot; fact after each answer.
             </li>
 
             <li>
-              Finish the challenge to
-              see your score and
-              streak.
-            </li>
-
-            <li>
-              Score at least 8 out of
-              10 to unlock the next
-              challenge.
-            </li>
-
-            <li>
-              Complete all nine
-              challenges or return the
-              next day for a fresh
-              question rotation.
+              Pass a challenge to unlock the next one, or come back tomorrow for a fresh set.
             </li>
           </ol>
 
@@ -1243,8 +1221,7 @@ export default function Home() {
             }}
           >
             <h3>
-              How many questions are
-              in the daily quiz?
+              Will the Q&amp;A pages spoil the daily quiz?
             </h3>
 
             <p
@@ -1253,39 +1230,10 @@ export default function Home() {
                 lineHeight: 1.7,
               }}
             >
-              There are nine
-              challenges with 10
-              questions in each,
-              giving you up to 90
-              questions across a full
-              Mind Sprint run.
-            </p>
-          </div>
-
-          <div
-            style={{
-              marginBottom:
-                '1.5rem',
-            }}
-          >
-            <h3>
-              What quiz topics are
-              included?
-            </h3>
-
-            <p
-              style={{
-                color: '#555',
-                lineHeight: 1.7,
-              }}
-            >
-              The nine categories are
-              General Knowledge, Word
-              &amp; Language, Pop
-              Culture, History, Smart
-              Numbers, Science,
-              Geography, Sports and
-              Nature &amp; Animals.
+              No. The Q&amp;A collections and the practice
+              questions on each category page are written
+              separately from the daily quiz, so you can read
+              them without giving away a day&apos;s answers.
             </p>
           </div>
 

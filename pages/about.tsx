@@ -142,7 +142,7 @@ export default function About() {
             marginTop: '-0.5rem',
           }}
         >
-          By Mind Sprint · Updated October 2026
+          By Mind Sprint · Updated December 2026
         </p>
 
         <p>
@@ -154,9 +154,7 @@ export default function About() {
 
         <p>
           The idea is simple: give players something interesting to think about
-          without requiring a long test or complicated setup. Each Mind Sprint
-          challenge contains 10 questions, shown one question at a time, with
-          immediate feedback and a score at the end.
+          without requiring a long test or complicated setup. Questions appear one at a time, with instant feedback and a score at the end of each challenge.
         </p>
 
         <h2>
@@ -164,9 +162,7 @@ export default function About() {
         </h2>
 
         <p>
-          Mind Sprint currently includes <strong>9 different challenges</strong>{' '}
-          with <strong>10 questions in each</strong>, giving players up to{' '}
-          <strong>90 questions</strong> across a complete Mind Sprint run.
+          There are nine quiz categories, listed below. Each one has its own page with five practice questions, and the How It Works page explains how scoring and unlocking work.
         </p>
 
         <p>
@@ -175,9 +171,7 @@ export default function About() {
         </p>
 
         <p>
-          The nine quiz categories are General Knowledge, Word &amp; Language,
-          Pop Culture, History, Smart Numbers, Science, Geography, Sports and
-          Nature &amp; Animals.
+          For a longer read, the Q&amp;A collections cover general knowledge, history, geography, science and sports, with an explanation for every answer.
         </p>
 
         <div
@@ -377,8 +371,7 @@ export default function About() {
         </p>
 
         <p>
-          Questions and explanatory information are reviewed as the site is
-          maintained. If you notice an incorrect answer, outdated fact or
+          Questions are written for a worldwide audience rather than for one country, and facts are checked before they are published. The Q&amp;A collections and the practice questions on each category page are written separately from the daily quiz, so reading them never gives away a day&apos;s answers. Questions and explanatory information are reviewed as the site is maintained. If you notice an incorrect answer, outdated fact or
           technical problem, please let us know so it can be reviewed.
         </p>
 
@@ -387,9 +380,7 @@ export default function About() {
         </h2>
 
         <p>
-          Players receive one point for each correct answer. A score of at least{' '}
-          <strong>8 out of 10</strong> is required to pass a challenge and
-          unlock the next one.
+          Each correct answer earns a point, and passing a challenge unlocks the next one.
         </p>
 
         <p>
@@ -465,9 +456,7 @@ export default function About() {
         </p>
 
         <p>
-          Challenge completions or test entries made before the official launch
-          will not be eligible for a prize. No purchase or payment will be
-          required to enter an eligible weekly draw.
+          Entries are open every week, and no purchase or payment is required to enter.
         </p>
 
         <p>
@@ -492,7 +481,7 @@ export default function About() {
         </h2>
 
         <p>
-          Mind Sprint is independently operated from Queensland, Australia.
+          <strong>Mind Sprint, operated by Chase Group Industries, Queensland, Australia.</strong>
         </p>
 
         <p>

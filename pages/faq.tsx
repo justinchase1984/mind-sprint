@@ -142,7 +142,7 @@ export default function FAQ() {
             marginTop: '-0.5rem',
           }}
         >
-          By Mind Sprint · Updated November 2026
+          By Mind Sprint · Updated December 2026
         </p>
 
         <p
@@ -164,10 +164,9 @@ export default function FAQ() {
         </h2>
 
         <p>
-          Mind Sprint is a free daily trivia and brain-challenge website. It
-          currently includes <strong>9 challenges</strong>, with{' '}
-          <strong>10 questions</strong> in each challenge, giving you up to{' '}
-          <strong>90 questions</strong> across a complete Mind Sprint run.
+          Mind Sprint is a free daily trivia and brain-challenge
+          website with nine quiz categories, from general knowledge and
+          words to sports, nature and animals.
         </p>
 
         <p>

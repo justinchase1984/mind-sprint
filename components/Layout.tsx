@@ -184,6 +184,18 @@ export default function Layout({ children, hideHeader = false }: LayoutProps) {
             </a>
           </Link>
         </div>
+
+        <p
+          style={{
+            textAlign: 'center',
+            color: '#777',
+            fontSize: '0.8rem',
+            margin: '1rem 0 0',
+          }}
+        >
+          © Mind Sprint, operated by Chase Group Industries, Queensland,
+          Australia.
+        </p>
       </footer>
     </>
   )
