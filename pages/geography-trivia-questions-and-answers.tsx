@@ -198,7 +198,7 @@ export default function GeographyTriviaQuestionsPage() {
               color: '#777',
             }}
           >
-            By the Mind Sprint team ·
+            By Mind Sprint ·
             Updated November 2026
           </p>
         </section>
@@ -279,7 +279,7 @@ export default function GeographyTriviaQuestionsPage() {
         {/* How to use */}
         <section style={textColumn}>
           <h2>
-            How to Use These Questions
+            Using These Questions
           </h2>
 
           <ul
@@ -290,42 +290,27 @@ export default function GeographyTriviaQuestionsPage() {
             }}
           >
             <li style={{ marginBottom: '0.75rem' }}>
-              <strong>Quiz nights:</strong>{' '}
-              each themed round has ten
-              questions, which suits a
-              standard pub-quiz round. Read
-              the explanation aloud after
-              revealing each answer. It
-              settles arguments and keeps
-              the table talking.
+              <strong>With a map or globe:</strong>{' '}
+              after each answer, find
+              the place on a map. Seeing
+              where a river or capital
+              sits makes it much easier
+              to remember.
             </li>
 
             <li style={{ marginBottom: '0.75rem' }}>
-              <strong>Classrooms:</strong>{' '}
-              the rounds work well as lesson
-              warm-ups or as a way to close
-              a unit on maps and places. The
-              explanations give students a
-              starting point for further
-              looking-up, without pretending
-              to be an atlas.
-            </li>
-
-            <li style={{ marginBottom: '0.75rem' }}>
-              <strong>Family and road trips:</strong>{' '}
-              pick a round, take turns asking,
-              and award a bonus point to anyone
-              who can add an extra fact about
-              the answer.
+              <strong>Geography lessons:</strong>{' '}
+              a single round is a quick
+              starter for a class on
+              rivers, capitals,
+              mountains or islands.
             </li>
 
             <li>
-              <strong>Solo practice:</strong>{' '}
-              cover the answer, commit to a
-              guess, then check. Committing
-              to an answer before you look
-              helps the fact stick far better
-              than simply reading.
+              <strong>Long drives:</strong>{' '}
+              read a question aloud and
+              let whoever answers first
+              choose the next round.
             </li>
           </ul>
         </section>

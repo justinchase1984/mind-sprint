@@ -15,7 +15,7 @@ const PAGE_TITLE =
   '80 Sports Trivia Questions & Answers | Mind Sprint'
 
 const PAGE_DESCRIPTION =
-  '80 original sports trivia questions with answers and short explanations, covering the Olympics, football, cricket, AFL and rugby, tennis and golf, US sports, Australian sporting legends, and famous records and oddities.'
+  '80 original sports trivia questions with answers and short explanations, covering the Olympics, football, cricket, rugby union and league, tennis and golf, US sports, sporting legends from around the world, and famous records and oddities.'
 
 const PUBLISHED = '2026-11-28'
 
@@ -27,7 +27,7 @@ const structuredData = {
   url: PAGE_URL,
   mainEntityOfPage: PAGE_URL,
   datePublished: PUBLISHED,
-  dateModified: PUBLISHED,
+  dateModified: '2026-12-13',
   inLanguage: 'en-AU',
   author: {
     '@type': 'Organization',
@@ -198,8 +198,8 @@ export default function SportsTriviaQuestionsPage() {
               color: '#777',
             }}
           >
-            By the Mind Sprint team ·
-            Updated November 2026
+            By Mind Sprint ·
+            Updated December 2026
           </p>
         </section>
 
@@ -225,10 +225,11 @@ export default function SportsTriviaQuestionsPage() {
           <p style={bodyText}>
             The eight rounds move from the
             Olympic Games and football,
-            through cricket, AFL and rugby,
-            tennis and golf, and the major
-            American sports, then a set of
-            Australian sporting legends and
+            through cricket, rugby union and
+            league, tennis and golf, and the
+            major American sports, then a set
+            of sporting legends from around
+            the world and
             a final round of records and
             oddities. They are meant for
             quiz nights, classrooms, family
@@ -313,45 +314,27 @@ export default function SportsTriviaQuestionsPage() {
             }}
           >
             <li style={{ marginBottom: '0.75rem' }}>
-              <strong>Quiz nights:</strong>{' '}
-              each themed round has ten
-              questions, which suits a
-              standard pub-quiz sports
-              round. Read the explanation
-              aloud after revealing each
-              answer. It settles arguments
-              about the rules and keeps the
-              table talking.
+              <strong>Sports round at a quiz night:</strong>{' '}
+              each round has ten
+              questions, the usual
+              length for a pub-quiz
+              sports round.
             </li>
 
             <li style={{ marginBottom: '0.75rem' }}>
-              <strong>Classrooms:</strong>{' '}
-              the rounds work well as lesson
-              warm-ups, house competitions
-              or a way to close a unit on a
-              sport, a tournament or a
-              famous athlete. The
-              explanations give students a
-              starting point for further
-              looking-up, without pretending
-              to be a textbook.
-            </li>
-
-            <li style={{ marginBottom: '0.75rem' }}>
-              <strong>Family and road trips:</strong>{' '}
-              pick a round, take turns asking,
-              and award a bonus point to anyone
-              who can add an extra fact about
-              the answer.
+              <strong>Debate starter:</strong>{' '}
+              many answers have a story
+              behind them. Read the
+              explanation aloud and see
+              who already knew it.
             </li>
 
             <li>
               <strong>Solo practice:</strong>{' '}
-              cover the answer, commit to a
-              guess, then check. Committing
-              to an answer before you look
-              helps the fact stick far better
-              than simply reading.
+              commit to a guess before
+              you look. Deciding first
+              helps the fact stick far
+              better than just reading.
             </li>
           </ul>
         </section>

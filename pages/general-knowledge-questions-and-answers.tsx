@@ -199,7 +199,7 @@ export default function GeneralKnowledgeQuestionsPage() {
               color: '#777',
             }}
           >
-            By the Mind Sprint team ·
+            By Mind Sprint ·
             Updated November 2026
           </p>
         </section>
@@ -259,7 +259,7 @@ export default function GeneralKnowledgeQuestionsPage() {
         {/* How to use */}
         <section style={textColumn}>
           <h2>
-            How to Use These Questions
+            Ways to Play With These Questions
           </h2>
 
           <ul
@@ -270,41 +270,29 @@ export default function GeneralKnowledgeQuestionsPage() {
             }}
           >
             <li style={{ marginBottom: '0.75rem' }}>
-              <strong>Quiz nights:</strong>{' '}
-              each themed round has nine or
-              ten questions, which suits a
-              standard pub-quiz round. Read
-              the explanation aloud after
-              revealing each answer. It
-              settles arguments and keeps
-              the table talking.
+              <strong>Team quiz:</strong>{' '}
+              split into two or more
+              teams, play one round each
+              and keep score on paper.
+              The explanations make good
+              tie-breakers.
             </li>
 
             <li style={{ marginBottom: '0.75rem' }}>
-              <strong>Classrooms:</strong>{' '}
-              the science, space, human body
-              and history rounds work well as
-              lesson warm-ups or end-of-term
-              revision. The explanations give
-              students a starting point for
-              further reading.
-            </li>
-
-            <li style={{ marginBottom: '0.75rem' }}>
-              <strong>Family and road trips:</strong>{' '}
-              pick a round, take turns asking,
-              and award a bonus point to anyone
-              who can add an extra fact about
-              the answer.
+              <strong>Lucky dip:</strong>{' '}
+              pick numbers between 1 and
+              100 at random and answer
+              whichever question comes
+              up, so nobody knows which
+              subject is next.
             </li>
 
             <li>
-              <strong>Solo practice:</strong>{' '}
-              cover the answer, commit to a
-              guess, then check. Committing
-              to an answer before you look
-              helps the fact stick far better
-              than simply reading.
+              <strong>Explain it back:</strong>{' '}
+              after each answer, see who
+              can say in one sentence
+              why it is right before you
+              read the note underneath.
             </li>
           </ul>
         </section>
