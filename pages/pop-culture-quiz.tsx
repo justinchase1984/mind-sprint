@@ -1,6 +1,8 @@
 // pages/pop-culture-quiz.tsx
 import Head from 'next/head'
 import Link from 'next/link'
+import SampleQuestions from '../components/SampleQuestions'
+import { QUIZ_SAMPLES } from '../lib/content/quizSamples'
 
 const PAGE_URL =
   'https://www.dailymindsprint.com/pop-culture-quiz'
@@ -174,8 +176,7 @@ export default function PopCultureQuizPage() {
               textAlign: 'center',
             }}
           >
-            Test Your Pop Culture
-            Knowledge
+            Film, TV, Music and Games
           </h2>
 
           <p
@@ -226,7 +227,7 @@ export default function PopCultureQuizPage() {
                 '1.5rem',
             }}
           >
-            What You Can Expect
+            What the Challenge Covers
           </h2>
 
           <div
@@ -332,6 +333,16 @@ export default function PopCultureQuizPage() {
           </div>
         </section>
 
+
+        {/* Sample questions */}
+        <SampleQuestions
+          heading={"Pop Culture Practice Round"}
+          intro={"Five questions spanning classic music, film, animation, games and books. Tap each one to check your answer."}
+          questions={QUIZ_SAMPLES["pop-culture"]}
+          variant="reveal"
+          playHref="/puzzle/1?challenge=3"
+          playLabel="Ready for the real thing? Start today’s challenge."
+        />
         {/* How it works */}
         <section
           style={{
@@ -392,108 +403,6 @@ export default function PopCultureQuizPage() {
             continue through the rest
             of the Mind Sprint daily
             quiz.
-          </p>
-        </section>
-
-        {/* Why play */}
-        <section
-          style={{
-            maxWidth: 760,
-            margin: '0 auto',
-            padding:
-              '2rem 1rem',
-          }}
-        >
-          <h2
-            style={{
-              textAlign: 'center',
-            }}
-          >
-            Why Play a Pop Culture
-            Quiz?
-          </h2>
-
-          <p
-            style={{
-              color: '#555',
-              lineHeight: 1.8,
-            }}
-          >
-            Pop culture quizzes test
-            the entertainment facts
-            and memories we pick up
-            from movies, television,
-            music and everyday media.
-            Some answers may come
-            instantly while others can
-            be surprisingly difficult.
-          </p>
-
-          <p
-            style={{
-              color: '#555',
-              lineHeight: 1.8,
-            }}
-          >
-            The variety makes Pop
-            Culture different from the
-            more traditional knowledge
-            categories in Mind Sprint
-            and adds another style of
-            challenge to the daily
-            quiz.
-          </p>
-        </section>
-
-        {/* Daily rotation */}
-        <section
-          style={{
-            maxWidth: 760,
-            margin: '0 auto',
-            padding:
-              '2rem 1rem',
-          }}
-        >
-          <h2
-            style={{
-              textAlign: 'center',
-            }}
-          >
-            Fresh Pop Culture
-            Questions Every Day
-          </h2>
-
-          <p
-            style={{
-              color: '#555',
-              lineHeight: 1.8,
-            }}
-          >
-            Mind Sprint uses rotating
-            question sets, so the Pop
-            Culture Challenge changes
-            from day to day. Returning
-            players can test their
-            entertainment knowledge
-            again without always
-            receiving the same set of
-            questions.
-          </p>
-
-          <p
-            style={{
-              color: '#555',
-              lineHeight: 1.8,
-            }}
-          >
-            Pop Culture is one of
-            nine Mind Sprint
-            categories, alongside
-            General Knowledge, Word
-            &amp; Language, History,
-            Smart Numbers, Science,
-            Geography, Sports and
-            Nature &amp; Animals.
           </p>
         </section>
 

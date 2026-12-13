@@ -1,6 +1,8 @@
 // pages/sports-quiz.tsx
 import Head from 'next/head'
 import Link from 'next/link'
+import SampleQuestions from '../components/SampleQuestions'
+import { QUIZ_SAMPLES } from '../lib/content/quizSamples'
 
 const PAGE_URL =
   'https://www.dailymindsprint.com/sports-quiz'
@@ -246,6 +248,16 @@ export default function SportsQuiz() {
           </p>
         </section>
 
+
+        {/* Sample questions */}
+        <SampleQuestions
+          heading={"Sample Sports Questions"}
+          intro={"Five questions from basketball, athletics, badminton, bowling and rugby, each with the answer and a quick explanation."}
+          questions={QUIZ_SAMPLES["sports"]}
+          variant="list"
+          playHref="/puzzle/1?challenge=8"
+          playLabel="Ready for the real thing? Start today’s challenge."
+        />
         {/* Topics */}
         <section
           style={{
@@ -259,7 +271,7 @@ export default function SportsQuiz() {
                 '1.5rem',
             }}
           >
-            What You Can Expect
+            Sports Covered
           </h2>
 
           <div
@@ -403,87 +415,6 @@ export default function SportsQuiz() {
             Challenge and unlock the
             final Mind Sprint
             challenge.
-          </p>
-        </section>
-
-        {/* Why play */}
-        <section
-          style={{
-            marginTop: '3rem',
-          }}
-        >
-          <h2>
-            Why Play a Sports Quiz?
-          </h2>
-
-          <p
-            style={{
-              color: '#555',
-            }}
-          >
-            Sports quizzes test the
-            facts and memorable moments
-            you pick up from watching,
-            playing and following sport
-            over the years.
-          </p>
-
-          <p
-            style={{
-              color: '#555',
-            }}
-          >
-            Because the Mind Sprint
-            Sports Challenge covers
-            different sports and time
-            periods, knowing everything
-            about one competition
-            alone may not be enough.
-            The mix keeps the challenge
-            broad and unpredictable.
-          </p>
-        </section>
-
-        {/* Rotation */}
-        <section
-          style={{
-            marginTop: '3rem',
-          }}
-        >
-          <h2>
-            Fresh Sports Questions
-            Every Day
-          </h2>
-
-          <p
-            style={{
-              color: '#555',
-            }}
-          >
-            Mind Sprint uses rotating
-            question sets, so the
-            Sports Challenge changes
-            from day to day. Returning
-            players can test their
-            sporting knowledge again
-            without always receiving
-            the same group of
-            questions.
-          </p>
-
-          <p
-            style={{
-              color: '#555',
-            }}
-          >
-            Sports is one of nine Mind
-            Sprint categories,
-            alongside General
-            Knowledge, Word &amp;
-            Language, Pop Culture,
-            History, Smart Numbers,
-            Science, Geography and
-            Nature &amp; Animals.
           </p>
         </section>
 

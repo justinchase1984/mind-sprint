@@ -1,6 +1,8 @@
 // pages/smart-numbers-quiz.tsx
 import Head from 'next/head'
 import Link from 'next/link'
+import SampleQuestions from '../components/SampleQuestions'
+import { QUIZ_SAMPLES } from '../lib/content/quizSamples'
 
 const PAGE_URL =
   'https://www.dailymindsprint.com/smart-numbers-quiz'
@@ -226,7 +228,7 @@ export default function SmartNumbersQuizPage() {
                 '1.5rem',
             }}
           >
-            What You Can Expect
+            The Kinds of Maths Involved
           </h2>
 
           <div
@@ -397,107 +399,16 @@ export default function SmartNumbersQuizPage() {
           </p>
         </section>
 
-        {/* Why play */}
-        <section
-          style={{
-            maxWidth: 760,
-            margin: '0 auto',
-            padding:
-              '2rem 1rem',
-          }}
-        >
-          <h2
-            style={{
-              textAlign: 'center',
-            }}
-          >
-            Why Play a Maths &amp;
-            Numbers Quiz?
-          </h2>
 
-          <p
-            style={{
-              color: '#555',
-              lineHeight: 1.8,
-            }}
-          >
-            Number quizzes can test
-            how quickly you recognise
-            relationships between
-            values and how accurately
-            you can perform simple
-            calculations without
-            overthinking them.
-          </p>
-
-          <p
-            style={{
-              color: '#555',
-              lineHeight: 1.8,
-            }}
-          >
-            The Smart Numbers
-            Challenge is designed to
-            mix straightforward
-            arithmetic with questions
-            involving percentages,
-            patterns and practical
-            number reasoning.
-          </p>
-        </section>
-
-        {/* Daily rotation */}
-        <section
-          style={{
-            maxWidth: 760,
-            margin: '0 auto',
-            padding:
-              '2rem 1rem',
-          }}
-        >
-          <h2
-            style={{
-              textAlign: 'center',
-            }}
-          >
-            Fresh Number Questions
-            Every Day
-          </h2>
-
-          <p
-            style={{
-              color: '#555',
-              lineHeight: 1.8,
-            }}
-          >
-            Mind Sprint uses rotating
-            question sets, so the
-            Smart Numbers Challenge
-            changes from day to day.
-            Returning players can test
-            their number skills again
-            without always receiving
-            the same group of
-            questions.
-          </p>
-
-          <p
-            style={{
-              color: '#555',
-              lineHeight: 1.8,
-            }}
-          >
-            Smart Numbers is one of
-            nine Mind Sprint
-            categories, alongside
-            General Knowledge, Word
-            &amp; Language, Pop
-            Culture, History, Science,
-            Geography, Sports and
-            Nature &amp; Animals.
-          </p>
-        </section>
-
+        {/* Sample questions */}
+        <SampleQuestions
+          heading={"Five Number Puzzles to Solve"}
+          intro={"Grab a pen if you like, though all five can be done in your head. Each answer shows the working."}
+          questions={QUIZ_SAMPLES["smart-numbers"]}
+          variant="reveal"
+          playHref="/puzzle/1?challenge=5"
+          playLabel="Ready for the real thing? Start today’s challenge."
+        />
         {/* CTA */}
         <section
           style={{

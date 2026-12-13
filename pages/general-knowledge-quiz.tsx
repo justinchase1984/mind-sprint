@@ -1,6 +1,8 @@
 // pages/general-knowledge-quiz.tsx
 import Head from 'next/head'
 import Link from 'next/link'
+import SampleQuestions from '../components/SampleQuestions'
+import { QUIZ_SAMPLES } from '../lib/content/quizSamples'
 
 const PAGE_URL =
   'https://www.dailymindsprint.com/general-knowledge-quiz'
@@ -215,6 +217,16 @@ export default function GeneralKnowledgeQuizPage() {
           </p>
         </section>
 
+
+        {/* Sample questions */}
+        <SampleQuestions
+          heading={"Five General Knowledge Questions to Warm Up"}
+          intro={"Here is a taste of the mix: the web, a US map puzzle, a Japanese art, a famous distress signal and a little geometry. Have a guess before you open each answer."}
+          questions={QUIZ_SAMPLES["general-knowledge"]}
+          variant="reveal"
+          playHref="/puzzle/1?challenge=1"
+          playLabel="Ready for the real thing? Start today’s challenge."
+        />
         {/* What to expect */}
         <section
           style={{
@@ -231,7 +243,7 @@ export default function GeneralKnowledgeQuizPage() {
                 '1.5rem',
             }}
           >
-            What You Can Expect
+            What the Questions Cover
           </h2>
 
           <div
@@ -399,57 +411,6 @@ export default function GeneralKnowledgeQuizPage() {
           </p>
         </section>
 
-        {/* Why play */}
-        <section
-          style={{
-            maxWidth: 760,
-            margin: '0 auto',
-            padding:
-              '2rem 1rem',
-          }}
-        >
-          <h2
-            style={{
-              textAlign: 'center',
-            }}
-          >
-            Why Play a General
-            Knowledge Quiz?
-          </h2>
-
-          <p
-            style={{
-              color: '#555',
-              lineHeight: 1.8,
-            }}
-          >
-            General knowledge quizzes
-            are a simple way to test
-            what you already know,
-            discover gaps in your
-            knowledge and learn
-            interesting new facts
-            along the way.
-          </p>
-
-          <p
-            style={{
-              color: '#555',
-              lineHeight: 1.8,
-            }}
-          >
-            Because the questions span
-            many different subjects,
-            you cannot rely on
-            expertise in just one
-            topic. That makes general
-            knowledge trivia a fun way
-            to challenge recall and
-            curiosity at the same
-            time.
-          </p>
-        </section>
-
         {/* Daily rotation */}
         <section
           style={{
@@ -464,8 +425,7 @@ export default function GeneralKnowledgeQuizPage() {
               textAlign: 'center',
             }}
           >
-            Fresh General Knowledge
-            Questions Every Day
+            A New Set Each Day
           </h2>
 
           <p

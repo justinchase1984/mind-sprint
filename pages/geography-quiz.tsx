@@ -1,6 +1,8 @@
 // pages/geography-quiz.tsx
 import Head from 'next/head'
 import Link from 'next/link'
+import SampleQuestions from '../components/SampleQuestions'
+import { QUIZ_SAMPLES } from '../lib/content/quizSamples'
 
 const PAGE_URL =
   'https://www.dailymindsprint.com/geography-quiz'
@@ -229,7 +231,7 @@ export default function GeographyQuizPage() {
                 '1.5rem',
             }}
           >
-            What You Can Expect
+            Where the Questions Take You
           </h2>
 
           <div
@@ -400,108 +402,16 @@ export default function GeographyQuizPage() {
           </p>
         </section>
 
-        {/* Why play */}
-        <section
-          style={{
-            maxWidth: 760,
-            margin: '0 auto',
-            padding:
-              '2rem 1rem',
-          }}
-        >
-          <h2
-            style={{
-              textAlign: 'center',
-            }}
-          >
-            Why Play a Geography Quiz?
-          </h2>
 
-          <p
-            style={{
-              color: '#555',
-              lineHeight: 1.8,
-            }}
-          >
-            Geography quizzes are a
-            simple way to test how
-            familiar you are with the
-            world around you. They can
-            challenge your recall of
-            countries and capitals
-            while also introducing
-            interesting physical and
-            cultural locations.
-          </p>
-
-          <p
-            style={{
-              color: '#555',
-              lineHeight: 1.8,
-            }}
-          >
-            Because Mind Sprint mixes
-            different parts of the
-            world together, a single
-            challenge can take you
-            from Africa to Europe,
-            Asia, the Americas and
-            Australia.
-          </p>
-        </section>
-
-        {/* Daily rotation */}
-        <section
-          style={{
-            maxWidth: 760,
-            margin: '0 auto',
-            padding:
-              '2rem 1rem',
-          }}
-        >
-          <h2
-            style={{
-              textAlign: 'center',
-            }}
-          >
-            Fresh Geography Questions
-            Every Day
-          </h2>
-
-          <p
-            style={{
-              color: '#555',
-              lineHeight: 1.8,
-            }}
-          >
-            Mind Sprint uses rotating
-            question sets, so the
-            Geography Challenge
-            changes from day to day.
-            Returning players can test
-            their world knowledge
-            again without always
-            receiving the same group
-            of questions.
-          </p>
-
-          <p
-            style={{
-              color: '#555',
-              lineHeight: 1.8,
-            }}
-          >
-            Geography is one of nine
-            Mind Sprint categories,
-            alongside General
-            Knowledge, Word &amp;
-            Language, Pop Culture,
-            History, Smart Numbers,
-            Science, Sports and
-            Nature &amp; Animals.
-          </p>
-        </section>
-
+        {/* Sample questions */}
+        <SampleQuestions
+          heading={"Sample Geography Questions With Answers"}
+          intro={"A short tour from the Middle East to North Africa, Asia, Scandinavia and North America. Each answer comes with a one-line note on why it is right."}
+          questions={QUIZ_SAMPLES["geography"]}
+          variant="list"
+          playHref="/puzzle/1?challenge=7"
+          playLabel="Ready for the real thing? Start today’s challenge."
+        />
         {/* CTA */}
         <section
           style={{
