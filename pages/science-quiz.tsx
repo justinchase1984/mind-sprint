@@ -1,6 +1,8 @@
 // pages/science-quiz.tsx
 import Head from 'next/head'
 import Link from 'next/link'
+import SampleQuestions from '../components/SampleQuestions'
+import { QUIZ_SAMPLES } from '../lib/content/quizSamples'
 
 const PAGE_URL =
   'https://www.dailymindsprint.com/science-quiz'
@@ -212,6 +214,16 @@ export default function ScienceQuizPage() {
           </p>
         </section>
 
+
+        {/* Sample questions */}
+        <SampleQuestions
+          heading={"Example Science Questions"}
+          intro={"A small sample from biology, physics and the human body, with the answer and a one-line explanation for each."}
+          questions={QUIZ_SAMPLES["science"]}
+          variant="list"
+          playHref="/puzzle/1?challenge=6"
+          playLabel="Ready for the real thing? Start today’s challenge."
+        />
         {/* What to expect */}
         <section
           style={{
@@ -228,7 +240,7 @@ export default function ScienceQuizPage() {
                 '1.5rem',
             }}
           >
-            What You Can Expect
+            Branches of Science Covered
           </h2>
 
           <div
@@ -396,57 +408,6 @@ export default function ScienceQuizPage() {
           </p>
         </section>
 
-        {/* Why play */}
-        <section
-          style={{
-            maxWidth: 760,
-            margin: '0 auto',
-            padding:
-              '2rem 1rem',
-          }}
-        >
-          <h2
-            style={{
-              textAlign: 'center',
-            }}
-          >
-            Why Play a Science Quiz?
-          </h2>
-
-          <p
-            style={{
-              color: '#555',
-              lineHeight: 1.8,
-            }}
-          >
-            Science quizzes are a fun
-            way to check how much you
-            remember about the world
-            around you while exploring
-            a wide range of subjects.
-            They can test both factual
-            knowledge and your ability
-            to connect scientific
-            ideas.
-          </p>
-
-          <p
-            style={{
-              color: '#555',
-              lineHeight: 1.8,
-            }}
-          >
-            Because the Mind Sprint
-            Science Challenge covers
-            different areas, you might
-            answer a question about the
-            human body, then move on to
-            forces, chemical elements,
-            earthquakes or the Solar
-            System.
-          </p>
-        </section>
-
         {/* Daily rotation */}
         <section
           style={{
@@ -461,8 +422,7 @@ export default function ScienceQuizPage() {
               textAlign: 'center',
             }}
           >
-            Fresh Science Questions
-            Every Day
+            Rotating Science Sets
           </h2>
 
           <p

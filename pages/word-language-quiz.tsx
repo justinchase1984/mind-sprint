@@ -1,6 +1,8 @@
 // pages/word-language-quiz.tsx
 import Head from 'next/head'
 import Link from 'next/link'
+import SampleQuestions from '../components/SampleQuestions'
+import { QUIZ_SAMPLES } from '../lib/content/quizSamples'
 
 const PAGE_URL =
   'https://www.dailymindsprint.com/word-language-quiz'
@@ -175,8 +177,7 @@ export default function WordLanguageQuizPage() {
               textAlign: 'center',
             }}
           >
-            Test Your Word &amp;
-            Language Skills
+            Words, Spelling and Meaning
           </h2>
 
           <p
@@ -228,7 +229,7 @@ export default function WordLanguageQuizPage() {
                 '1.5rem',
             }}
           >
-            What You Can Expect
+            Skills You Will Use
           </h2>
 
           <div
@@ -335,6 +336,16 @@ export default function WordLanguageQuizPage() {
           </div>
         </section>
 
+
+        {/* Sample questions */}
+        <SampleQuestions
+          heading={"Word and Language Questions With Answers"}
+          intro={"Five examples covering plurals, punctuation, word roots and meanings, with the answer and a short note on each."}
+          questions={QUIZ_SAMPLES["word-language"]}
+          variant="list"
+          playHref="/puzzle/1?challenge=2"
+          playLabel="Ready for the real thing? Start today’s challenge."
+        />
         {/* How it works */}
         <section
           style={{
@@ -398,56 +409,6 @@ export default function WordLanguageQuizPage() {
           </p>
         </section>
 
-        {/* Why play */}
-        <section
-          style={{
-            maxWidth: 760,
-            margin: '0 auto',
-            padding:
-              '2rem 1rem',
-          }}
-        >
-          <h2
-            style={{
-              textAlign: 'center',
-            }}
-          >
-            Why Play a Word &amp;
-            Language Quiz?
-          </h2>
-
-          <p
-            style={{
-              color: '#555',
-              lineHeight: 1.8,
-            }}
-          >
-            Word quizzes can challenge
-            both knowledge and careful
-            thinking. A word that
-            looks familiar may have
-            several meanings, and
-            small differences in
-            spelling or grammar can
-            completely change an
-            answer.
-          </p>
-
-          <p
-            style={{
-              color: '#555',
-              lineHeight: 1.8,
-            }}
-          >
-            Testing vocabulary and
-            language knowledge can
-            also introduce you to new
-            words and remind you of
-            rules or definitions that
-            are easy to forget.
-          </p>
-        </section>
-
         {/* Daily rotation */}
         <section
           style={{
@@ -462,8 +423,7 @@ export default function WordLanguageQuizPage() {
               textAlign: 'center',
             }}
           >
-            Fresh Word Questions
-            Every Day
+            New Words to Work With
           </h2>
 
           <p

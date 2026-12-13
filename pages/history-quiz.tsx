@@ -1,6 +1,8 @@
 // pages/history-quiz.tsx
 import Head from 'next/head'
 import Link from 'next/link'
+import SampleQuestions from '../components/SampleQuestions'
+import { QUIZ_SAMPLES } from '../lib/content/quizSamples'
 
 const PAGE_URL =
   'https://www.dailymindsprint.com/history-quiz'
@@ -230,7 +232,7 @@ export default function HistoryQuizPage() {
                 '1.5rem',
             }}
           >
-            What You Can Expect
+            Eras and Topics
           </h2>
 
           <div
@@ -398,106 +400,16 @@ export default function HistoryQuizPage() {
           </p>
         </section>
 
-        {/* Why play */}
-        <section
-          style={{
-            maxWidth: 760,
-            margin: '0 auto',
-            padding:
-              '2rem 1rem',
-          }}
-        >
-          <h2
-            style={{
-              textAlign: 'center',
-            }}
-          >
-            Why Play a History Quiz?
-          </h2>
 
-          <p
-            style={{
-              color: '#555',
-              lineHeight: 1.8,
-            }}
-          >
-            History quizzes can test
-            both memory and
-            understanding by asking
-            you to connect people,
-            places, dates and events.
-            They are also a simple way
-            to discover topics you may
-            want to learn more about.
-          </p>
-
-          <p
-            style={{
-              color: '#555',
-              lineHeight: 1.8,
-            }}
-          >
-            Because Mind Sprint mixes
-            different historical
-            periods together, you
-            might move from the
-            ancient world to the
-            twentieth century within
-            the same challenge.
-          </p>
-        </section>
-
-        {/* Daily rotation */}
-        <section
-          style={{
-            maxWidth: 760,
-            margin: '0 auto',
-            padding:
-              '2rem 1rem',
-          }}
-        >
-          <h2
-            style={{
-              textAlign: 'center',
-            }}
-          >
-            Fresh History Questions
-            Every Day
-          </h2>
-
-          <p
-            style={{
-              color: '#555',
-              lineHeight: 1.8,
-            }}
-          >
-            Mind Sprint uses rotating
-            question sets, so the
-            History Challenge changes
-            from day to day. Returning
-            players can test their
-            history knowledge again
-            without always receiving
-            the same set of questions.
-          </p>
-
-          <p
-            style={{
-              color: '#555',
-              lineHeight: 1.8,
-            }}
-          >
-            History is one of nine
-            Mind Sprint categories,
-            alongside General
-            Knowledge, Word &amp;
-            Language, Pop Culture,
-            Smart Numbers, Science,
-            Geography, Sports and
-            Nature &amp; Animals.
-          </p>
-        </section>
-
+        {/* Sample questions */}
+        <SampleQuestions
+          heading={"Try Five History Questions"}
+          intro={"These five travel from ancient Greece to the 20th century. Answer them in your head first, then reveal the answer and a short explanation."}
+          questions={QUIZ_SAMPLES["history"]}
+          variant="reveal"
+          playHref="/puzzle/1?challenge=4"
+          playLabel="Ready for the real thing? Start today’s challenge."
+        />
         {/* CTA */}
         <section
           style={{

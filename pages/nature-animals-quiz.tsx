@@ -1,6 +1,8 @@
 // pages/nature-animals-quiz.tsx
 import Head from 'next/head'
 import Link from 'next/link'
+import SampleQuestions from '../components/SampleQuestions'
+import { QUIZ_SAMPLES } from '../lib/content/quizSamples'
 
 const PAGE_URL =
   'https://www.dailymindsprint.com/nature-animals-quiz'
@@ -245,6 +247,16 @@ export default function NatureAnimalsQuiz() {
           </p>
         </section>
 
+
+        {/* Sample questions */}
+        <SampleQuestions
+          heading={"Nature and Animal Questions to Try"}
+          intro={"Five quick questions about insects, birds, big cats and amphibians, each with the answer and a short fact."}
+          questions={QUIZ_SAMPLES["nature-animals"]}
+          variant="list"
+          playHref="/puzzle/1?challenge=9"
+          playLabel="Ready for the real thing? Start today’s challenge."
+        />
         {/* Topics */}
         <section
           style={{
@@ -258,7 +270,7 @@ export default function NatureAnimalsQuiz() {
                 '1.5rem',
             }}
           >
-            What You Can Expect
+            Topics in This Challenge
           </h2>
 
           <div
@@ -405,45 +417,6 @@ export default function NatureAnimalsQuiz() {
           </p>
         </section>
 
-        {/* Why play */}
-        <section
-          style={{
-            marginTop: '3rem',
-          }}
-        >
-          <h2>
-            Why Play a Nature &amp;
-            Animals Quiz?
-          </h2>
-
-          <p
-            style={{
-              color: '#555',
-            }}
-          >
-            Nature quizzes are a
-            simple way to test what you
-            know about the living world
-            and discover facts about
-            species and environments
-            you may not encounter every
-            day.
-          </p>
-
-          <p
-            style={{
-              color: '#555',
-            }}
-          >
-            Because the challenge
-            covers a wide range of
-            animals, plants and
-            ecosystems, each round can
-            test a different part of
-            your knowledge.
-          </p>
-        </section>
-
         {/* Rotation */}
         <section
           style={{
@@ -451,8 +424,7 @@ export default function NatureAnimalsQuiz() {
           }}
         >
           <h2>
-            Fresh Nature Questions
-            Every Day
+            Why the Questions Change
           </h2>
 
           <p
