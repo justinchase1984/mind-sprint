@@ -162,7 +162,7 @@ export default function BrainTraining() {
             marginTop: '-0.5rem',
           }}
         >
-          By Mind Sprint · Updated October 2026
+          By Mind Sprint · Updated December 2026
         </p>
 
         <p>
@@ -215,7 +215,7 @@ export default function BrainTraining() {
         </p>
 
         <p>
-          Each challenge contains 10 questions, shown one question per page.
+          Each challenge is a short set of multiple-choice questions, shown one at a time.
           This keeps the experience simple and lets you focus on one decision at
           a time.
         </p>

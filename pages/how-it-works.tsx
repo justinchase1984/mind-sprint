@@ -146,7 +146,7 @@ export default function HowItWorks() {
             marginTop: 0,
           }}
         >
-          By Mind Sprint · Updated November 2026
+          By Mind Sprint · Updated December 2026
         </p>
 
         <p
@@ -168,6 +168,28 @@ export default function HowItWorks() {
           You can play one challenge when you have a few spare minutes or keep
           progressing through several challenges in the same session.
         </p>
+
+        <figure style={{ margin: '1.5rem 0' }}>
+          <img
+            src="/images/mind-sprint-home-screen.jpg"
+            width={900}
+            height={640}
+            loading="lazy"
+            alt="Screenshot of the Mind Sprint home page showing the Start Today&apos;s Quiz button and cards for the 9 daily challenges, 90 questions and fresh daily sets"
+            style={{
+              width: '100%',
+              height: 'auto',
+              border: '1px solid #e6e6e6',
+              borderRadius: 8,
+            }}
+          />
+          <figcaption
+            style={{ color: '#777', fontSize: 14, marginTop: 6 }}
+          >
+            The Mind Sprint home page, where each day&apos;s quiz starts.
+          </figcaption>
+        </figure>
+
 
         {/* AdSense-ready slot: top content */}
         <div
@@ -210,6 +232,28 @@ export default function HowItWorks() {
             time.
           </li>
         </ol>
+
+        <figure style={{ margin: '1.5rem 0' }}>
+          <img
+            src="/images/mind-sprint-question-screen.jpg"
+            width={900}
+            height={440}
+            loading="lazy"
+            alt="Screenshot of a Mind Sprint question screen showing the Challenge 1 heading, a Question 1 of 10 progress bar and four answer buttons, with the question and answers blurred"
+            style={{
+              width: '100%',
+              height: 'auto',
+              border: '1px solid #e6e6e6',
+              borderRadius: 8,
+            }}
+          />
+          <figcaption
+            style={{ color: '#777', fontSize: 14, marginTop: 6 }}
+          >
+            A question screen. The question and answers are blurred here so this page never spoils the daily quiz.
+          </figcaption>
+        </figure>
+
 
         <h2
           style={{
@@ -489,9 +533,7 @@ export default function HowItWorks() {
           }}
         >
           Each <strong>different challenge</strong> completed during the weekly
-          draw period will earn <strong>1 entry</strong>. Because there are 9
-          challenges, the maximum will be{' '}
-          <strong>9 entries per week</strong>.
+          draw period earns <strong>1 entry</strong>. Because there are 9 challenges, the maximum is{' '} <strong>9 entries per week</strong>.
         </p>
 
         <p
@@ -499,9 +541,7 @@ export default function HowItWorks() {
             color: '#555',
           }}
         >
-          Replaying the same challenge during the same weekly draw will not
-          create another entry for that challenge, and your score will not
-          change the number of entries you receive.
+          Replaying the same challenge during the same weekly draw does not create another entry for that challenge, and your score does not change the number of entries you receive.
         </p>
 
         <p
@@ -510,9 +550,7 @@ export default function HowItWorks() {
           }}
         >
           The weekly digital reward is worth approximately{' '}
-          <strong>A$25 or the local-currency equivalent</strong>. One eligible
-          entry will be randomly selected after the completed weekly draw
-          period.
+          <strong>A$25 or the local-currency equivalent</strong>. One eligible entry is randomly selected after each weekly draw period closes.
         </p>
 
         <p
@@ -520,9 +558,7 @@ export default function HowItWorks() {
             color: '#555',
           }}
         >
-          The first official draw will begin only when Mind Sprint announces
-          that entries are open. Challenge completions made before that launch
-          will not count as prize draw entries.
+          Entries are open every week. Each weekly draw period runs from Monday 12:00 am to Sunday 11:59:59 pm AEST (Queensland time), and the winning entry is normally drawn within 7 days after the period closes.
         </p>
 
         <p>
@@ -563,10 +599,7 @@ export default function HowItWorks() {
             color: '#555',
           }}
         >
-          An email address will only be required if you choose to participate
-          in the weekly prize draw once it is officially live, so Mind Sprint
-          can associate entries with you and contact you if your entry is
-          selected.
+          An email address is only required if you choose to enter the weekly prize draw, so Mind Sprint can link your entries to you and contact you if your entry is selected.
         </p>
 
         <p
@@ -612,8 +645,7 @@ export default function HowItWorks() {
           </li>
 
           <li>
-            Complete different challenges if you want to build more weekly draw
-            entries once the draw is live.
+            Complete different challenges if you want to build up more weekly draw entries.
           </li>
 
           <li>
