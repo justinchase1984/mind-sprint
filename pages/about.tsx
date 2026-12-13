@@ -481,7 +481,7 @@ export default function About() {
         </h2>
 
         <p>
-          <strong>Mind Sprint, operated by Chase Group Industries, Queensland, Australia.</strong>
+          <strong>Mind Sprint, operated by Chase Group Industries Pty Ltd.</strong>
         </p>
 
         <p>
