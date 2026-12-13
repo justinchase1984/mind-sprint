@@ -193,8 +193,8 @@ export default function Layout({ children, hideHeader = false }: LayoutProps) {
             margin: '1rem 0 0',
           }}
         >
-          © Mind Sprint, operated by Chase Group Industries, Queensland,
-          Australia.
+          © {new Date().getFullYear()} Mind Sprint, operated by Chase Group
+          Industries Pty Ltd.
         </p>
       </footer>
     </>
