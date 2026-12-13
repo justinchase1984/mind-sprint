@@ -546,8 +546,7 @@ export default function FAQ() {
         </p>
 
         <p>
-          Test entries or challenge completions made before the official launch
-          are not eligible for a prize.
+          Prize entries are never connected to viewing, clicking or interacting with advertisements.
         </p>
 
         <h2
@@ -661,6 +660,12 @@ export default function FAQ() {
           Mind Sprint will use the email address associated with the selected
           entry to contact the entrant and complete any required eligibility
           checks before a prize is issued.
+        </p>
+
+        <p>
+          Please reply within 7 days of being contacted. If a selected entrant
+          does not reply in time or is not eligible, a replacement winner may
+          be drawn from the remaining valid entries.
         </p>
 
         <h2

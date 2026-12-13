@@ -558,7 +558,7 @@ export default function HowItWorks() {
             color: '#555',
           }}
         >
-          Entries are open every week. Each weekly draw period runs from Monday 12:00 am to Sunday 11:59:59 pm AEST (Queensland time), and the winning entry is normally drawn within 7 days after the period closes.
+          Entries are open every week. Each weekly draw period runs from Monday 12:00 am to Sunday 11:59:59 pm AEST (Queensland time), and the winning entry is normally drawn within 7 days after the period closes. If the selected entrant does not reply within 7 days of being contacted, or is not eligible, a replacement winner may be drawn from the remaining valid entries. Prize entries are never connected to viewing, clicking or interacting with advertisements.
         </p>
 
         <p>
