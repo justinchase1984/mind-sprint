@@ -118,6 +118,12 @@ export default function Layout({ children, hideHeader = false }: LayoutProps) {
             </a>
           </Link>
 
+          <Link href="/guides" legacyBehavior>
+            <a className="ms-navlink" style={{ color: '#000' }}>
+              Guides
+            </a>
+          </Link>
+
           <Link href="/general-knowledge-questions-and-answers" legacyBehavior>
             <a className="ms-navlink" style={{ color: '#000' }}>
               Questions &amp; Answers
