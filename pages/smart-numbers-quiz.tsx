@@ -600,6 +600,91 @@ export default function SmartNumbersQuizPage() {
             </Link>
           </div>
         </section>
+        {/* Added background section */}
+        <section
+          style={{
+            maxWidth: 760,
+            margin: '0 auto',
+            padding: '1.5rem 1rem',
+          }}
+        >
+          <h2>{"Famous Numbers and Patterns"}</h2>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Some numbers turn up again and again in puzzles, nature and everyday life. The Fibonacci sequence, in which each number is the sum of the two before it (1, 1, 2, 3, 5, 8, 13 and so on), appears in the spirals of sunflower heads and pine cones. Pi, the ratio of a circle&apos;s circumference to its diameter, begins 3.14159 and continues forever without repeating.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Prime numbers, which can only be divided evenly by 1 and themselves, have fascinated mathematicians for more than two thousand years. The Greek scholar Euclid proved that there are infinitely many of them. Today, very large primes play an important role in keeping online information secure.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Our everyday counting system is based on ten, probably because people counted on their fingers. Other systems have been used too: the ancient Babylonians counted in sixties, which is why an hour has 60 minutes and a circle has 360 degrees.
+          </p>
+        </section>
+
+        {/* Added background section */}
+        <section
+          style={{
+            maxWidth: 760,
+            margin: '0 auto',
+            padding: '1.5rem 1rem 4rem',
+          }}
+        >
+          <h2>{"Mental Maths Tricks Worth Knowing"}</h2>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Many calculations become easier if you break numbers into friendlier parts. To multiply by 5, multiply by 10 and halve the result. To multiply by 9, multiply by 10 and subtract the original number. To add a long list, look for pairs that make round numbers such as 10 or 100.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Estimating first is a good way to catch mistakes. Before working out an exact answer, round the numbers and do a quick rough calculation. If your exact answer is far from the estimate, it is worth checking your working.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            For sequences, compare neighbouring numbers. Ask whether they go up by the same amount, are multiplied by the same number, or follow another pattern such as adding the previous two numbers. Testing these simple ideas in order solves most puzzle sequences.
+          </p>
+        
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Practising little and often works well for mental maths. Short daily challenges, such as working out a discount or splitting a bill in your head, keep these skills sharp without feeling like homework.
+          </p>
+        </section>
+
       </main>
     </>
   )

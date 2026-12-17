@@ -641,6 +641,82 @@ export default function GeographyQuizPage() {
             </Link>
           </div>
         </section>
+        {/* Added background section */}
+        <section
+          style={{
+            maxWidth: 760,
+            margin: '0 auto',
+            padding: '1.5rem 1rem',
+          }}
+        >
+          <h2>{"How Maps and Borders Shape Our View of the World"}</h2>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Every flat map is a compromise, because the Earth is roughly a sphere. The Mercator projection, created in 1569 for navigation, shows directions accurately but makes places near the poles look much larger than they really are. On many classroom maps, Greenland appears similar in size to Africa, even though Africa is about fourteen times bigger.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Borders change over time as well. New countries appear, old ones split or join, and capital cities sometimes move. Brasilia replaced Rio de Janeiro as Brazil&apos;s capital in 1960, and Kazakhstan moved its capital from Almaty to the city now called Astana in 1997. Keeping track of these changes is part of what makes geography interesting.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Place names also carry history. Many names describe features of the land, honour explorers or leaders, or come from the languages of the people who lived there first. Learning what a name means can make the place itself easier to remember.
+          </p>
+        </section>
+
+        {/* Added background section */}
+        <section
+          style={{
+            maxWidth: 760,
+            margin: '0 auto',
+            padding: '1.5rem 1rem 4rem',
+          }}
+        >
+          <h2>{"Tips for Remembering Countries and Places"}</h2>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            A globe or atlas is a great tool for geography practice. Instead of learning capitals as a list, find each country on the map and notice its neighbours, coastline and major rivers. Knowing that a country is landlocked, or that it borders the sea on two sides, gives you extra clues to draw on.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Group places by region. Learning the countries of South America or South East Asia together helps you see patterns, such as which countries share a language or a mountain range. Comparing sizes and populations can also help, because record-holders such as the largest country or the longest river often appear in quizzes.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Travel programmes, maps in news reports and the locations mentioned in books and films can all add to your mental map. Each time you hear about a place, try to picture where it sits in the world.
+          </p>
+        </section>
+
       </main>
     </>
   )

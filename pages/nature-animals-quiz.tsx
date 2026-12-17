@@ -505,6 +505,91 @@ export default function NatureAnimalsQuiz() {
             </a>
           </Link>
         </section>
+        {/* Added background section */}
+        <section
+          style={{
+            maxWidth: 760,
+            margin: '0 auto',
+            padding: '1.5rem 1rem',
+          }}
+        >
+          <h2>{"Record Breakers of the Natural World"}</h2>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            The natural world is full of extremes. The blue whale is the largest animal known to have ever lived, growing up to around 30 metres long. At the other end of the scale, tiny tardigrades, sometimes called water bears, are less than a millimetre long and can survive conditions that would kill most other animals.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Plants hold records too. Giant sequoias are among the most massive living things on Earth, and some bristlecone pines in North America are more than 4,000 years old. The corpse flower, native to Sumatra, produces one of the largest flower structures in the world and is famous for its smell of rotting flesh.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Animals also show amazing abilities. Cheetahs are the fastest land animals, peregrine falcons can dive at more than 300 kilometres per hour, and Arctic terns migrate from the Arctic to the Antarctic and back each year, one of the longest journeys of any animal.
+          </p>
+        </section>
+
+        {/* Added background section */}
+        <section
+          style={{
+            maxWidth: 760,
+            margin: '0 auto',
+            padding: '1.5rem 1rem 4rem',
+          }}
+        >
+          <h2>{"Ways to Learn More About Wildlife"}</h2>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Observing nature close to home is a simple way to build knowledge. Watching birds in a garden or park, noticing which insects visit flowers, or looking at the shapes of leaves can teach you to recognise species and understand their habits.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Nature documentaries and museum collections are useful too, especially for animals and habitats you may never see in person. When you learn about a species, try to remember where it lives and what it eats, because these details often appear in quiz questions.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Grouping animals by their features helps as well. Knowing the differences between mammals, birds, reptiles, amphibians and fish, or between insects and spiders, gives you a framework for sorting new facts and avoiding common mix-ups.
+          </p>
+        
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Habitats shape the animals that live in them. Desert animals such as camels and fennec foxes have ways to cope with heat and scarce water, while polar animals such as penguins and Arctic foxes are adapted to the cold.
+          </p>
+        </section>
+
       </main>
     </>
   )

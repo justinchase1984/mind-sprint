@@ -652,6 +652,82 @@ export default function WordLanguageQuizPage() {
             </Link>
           </div>
         </section>
+        {/* Added background section */}
+        <section
+          style={{
+            maxWidth: 760,
+            margin: '0 auto',
+            padding: '1.5rem 1rem',
+          }}
+        >
+          <h2>{"How English Became a Word Collector"}</h2>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            English has borrowed words from hundreds of languages, which is one reason its spelling and vocabulary can seem unpredictable. From Latin and French came many formal and legal words after the Norman conquest of 1066, while Old Norse, brought by Viking settlers, gave English everyday words such as &apos;sky&apos;, &apos;egg&apos; and &apos;window&apos;.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Trade and exploration added more. &apos;Sugar&apos; and &apos;cotton&apos; came through Arabic, &apos;shampoo&apos; from Hindi, &apos;tycoon&apos; from Japanese and &apos;chocolate&apos; from Nahuatl, the language of the Aztecs, by way of Spanish. Each borrowed word carries a trace of the contact between cultures that introduced it.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            This mixed history explains why English often has several words with similar meanings, such as &apos;ask&apos;, &apos;question&apos; and &apos;interrogate&apos;, each with a slightly different tone. It also explains odd spellings, because words kept letters from the languages they came from.
+          </p>
+        </section>
+
+        {/* Added background section */}
+        <section
+          style={{
+            maxWidth: 760,
+            margin: '0 auto',
+            padding: '1.5rem 1rem 4rem',
+          }}
+        >
+          <h2>{"Sharpening Your Word Skills"}</h2>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Reading widely is one of the most natural ways to grow your vocabulary, because you meet new words in context and see how they are used. When you come across an unfamiliar word, try to guess its meaning from the surrounding sentence before checking a dictionary.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Breaking words into parts is another useful technique. Many English words are built from prefixes, roots and suffixes, so recognising pieces such as &apos;un-&apos;, &apos;tele-&apos; or &apos;-ology&apos; can help you work out a meaning you have never learned directly.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            For spelling, look for patterns and tricky spots rather than trying to memorise every letter. Saying a word the way it is spelled, such as &apos;Wed-nes-day&apos;, or remembering a short phrase can fix difficult spellings in your mind. Keeping a list of words you often misspell and reviewing it now and then also helps.
+          </p>
+        </section>
+
       </main>
     </>
   )

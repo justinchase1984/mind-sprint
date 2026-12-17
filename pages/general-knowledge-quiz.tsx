@@ -643,6 +643,82 @@ export default function GeneralKnowledgeQuizPage() {
             </Link>
           </div>
         </section>
+        {/* Added background section */}
+        <section
+          style={{
+            maxWidth: 760,
+            margin: '0 auto',
+            padding: '1.5rem 1rem',
+          }}
+        >
+          <h2>{"Where General Knowledge Comes From"}</h2>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            General knowledge is built up gradually, often without us noticing. School lessons, news reports, conversations, travel, films, books and even food packaging all leave small pieces of information behind. Because these facts arrive from so many directions, two people can have very different strengths: one may know a lot about world politics, while another shines on music, sport or food.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Some facts become widely known because they are repeated in everyday life, such as the number of days in a year or the colours of a rainbow. Others spread through famous stories, like the apple that supposedly inspired Isaac Newton to think about gravity. Knowing where a fact came from can make it easier to recall, because the memory is tied to a place, a person or a moment rather than floating on its own.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            It is also worth remembering that some popular &apos;facts&apos; are myths. Bulls are not enraged by the colour red, and people use far more than a tenth of their brains. Checking surprising claims against reliable sources is a good habit for anyone who enjoys trivia.
+          </p>
+        </section>
+
+        {/* Added background section */}
+        <section
+          style={{
+            maxWidth: 760,
+            margin: '0 auto',
+            padding: '1.5rem 1rem 4rem',
+          }}
+        >
+          <h2>{"Ways to Widen Your General Knowledge"}</h2>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Curiosity is the best starting point. When a question surprises you, take a moment to find out a little more about the answer, such as where it happened, who was involved or what came afterwards. Those extra details create links that make the original fact easier to remember.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Variety matters too. If you mostly read about one subject, try mixing in something different each week, perhaps a documentary about space, a novel set in another country or a news story from a part of the world you rarely follow. Over time, this builds a broader base of knowledge to draw on.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Finally, test yourself regularly rather than simply rereading facts. Trying to recall an answer, even when you get it wrong, makes the correct answer more memorable once you see it. Short daily quizzes are a simple way to put this into practice.
+          </p>
+        </section>
+
       </main>
     </>
   )
