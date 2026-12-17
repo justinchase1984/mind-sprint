@@ -608,6 +608,82 @@ export default function HistoryQuizPage() {
             </Link>
           </div>
         </section>
+        {/* Added background section */}
+        <section
+          style={{
+            maxWidth: 760,
+            margin: '0 auto',
+            padding: '1.5rem 1rem',
+          }}
+        >
+          <h2>{"How Historians Piece the Past Together"}</h2>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Much of what we know about earlier times comes from sources left behind by the people who lived then. Written sources include letters, laws, tax records, diaries and newspapers, while physical sources include buildings, tools, coins, pottery and works of art. For periods before writing, such as the Stone Age, archaeologists rely almost entirely on objects and sites dug from the ground.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Every source has limits. A royal inscription may exaggerate a victory, and a diary records only one person&apos;s view. Historians compare different kinds of evidence, look at who produced it and why, and revise their conclusions when new discoveries come to light. Radiocarbon dating, for example, has helped settle the ages of ancient sites, and DNA studies have added fresh clues about how early peoples moved and mixed.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Knowing this helps with history quizzes, because many questions are really about where a piece of evidence comes from. A date carved on a monument, a treaty signed by two rulers or a chronicle written centuries later each tells a slightly different kind of story.
+          </p>
+        </section>
+
+        {/* Added background section */}
+        <section
+          style={{
+            maxWidth: 760,
+            margin: '0 auto',
+            padding: '1.5rem 1rem 4rem',
+          }}
+        >
+          <h2>{"Building a Timeline in Your Head"}</h2>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            History questions often become easier once you can place events in the right order. Rather than memorising hundreds of separate dates, it helps to build a mental timeline around a handful of well-known anchor points and then slot other events before or after them.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Useful anchors include the building of the Egyptian pyramids at Giza around 2500 BC, the height of the Roman Empire in the first and second centuries AD, the fall of Constantinople in 1453, the start of the French Revolution in 1789 and the two world wars of the 20th century. If you know roughly where an event sits between two anchors, you can often rule out answers from the wrong century.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            It also helps to link events across regions. When the Maya were building cities in Central America, the Roman Empire was at its height across the Mediterranean, and when the Black Death reached Europe, the Mali Empire in West Africa was flourishing. Seeing history as many stories happening at the same time makes individual facts easier to remember.
+          </p>
+        </section>
+
       </main>
     </>
   )

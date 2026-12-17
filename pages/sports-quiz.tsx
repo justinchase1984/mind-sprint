@@ -503,6 +503,100 @@ export default function SportsQuiz() {
           </p>
         </section>
 
+        {/* Added background section */}
+        <section
+          style={{
+            maxWidth: 760,
+            margin: '0 auto',
+            padding: '1.5rem 1rem',
+          }}
+        >
+          <h2>{"Where Many Popular Sports Began"}</h2>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Many sports played around the world today took their modern form in the 19th century, when rules were written down and clubs and associations were founded. Football&apos;s rules were standardised in England in 1863, and tennis developed from earlier racket games before the first Wimbledon championship in 1877.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Other sports have much older roots. A ball game was played in ancient Mesoamerica thousands of years ago, wrestling appears in ancient art from several civilisations, and polo has a long history in Persia and Central Asia. These early games show that people have enjoyed organised sport for a very long time.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            The modern Olympic Games, revived in Athens in 1896, helped spread sports internationally. Today, events such as the FIFA World Cup, the Rugby World Cup, the Cricket World Cup and the Olympics bring together athletes and fans from almost every country.
+          </p>
+        </section>
+
+        {/* Added background section */}
+        <section
+          style={{
+            maxWidth: 760,
+            margin: '0 auto',
+            padding: '1.5rem 1rem 4rem',
+          }}
+        >
+          <h2>{"Getting Better at Sports Quizzes"}</h2>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Sports trivia often mixes three kinds of knowledge: rules, records and famous moments. If you understand the basic rules of a sport, such as how points are scored or how long a match lasts, questions about that sport become much easier to follow.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Records are easier to remember when you know the story behind them. A record set in unusual conditions, or by an athlete who overcame difficulties, tends to stick in the memory better than a bare number.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Following major tournaments is a natural way to keep up to date. Host countries, winners and standout performances from recent events often appear in quizzes, and comparing them with earlier editions helps you build a sense of sporting history.
+          </p>
+        
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Many sports also have their own famous venues and traditions, from the All England Club in London to the Maracanã stadium in Rio de Janeiro, and learning these landmarks adds another enjoyable layer to sports knowledge.
+          </p>
+        
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Team sports and individual sports also reward different skills, and comparing them, from relay races in athletics to doubles matches in tennis, shows how varied competition can be. Knowing a sport&apos;s scoring terms, such as a birdie in golf or a home run in baseball, is another useful shortcut.
+          </p>
+        </section>
+
       </main>
     </>
   )

@@ -671,6 +671,82 @@ export default function ScienceQuizPage() {
             </Link>
           </div>
         </section>
+        {/* Added background section */}
+        <section
+          style={{
+            maxWidth: 760,
+            margin: '0 auto',
+            padding: '1.5rem 1rem',
+          }}
+        >
+          <h2>{"How Scientific Discoveries Happen"}</h2>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Science moves forward by asking questions, making observations and testing ideas. Sometimes progress comes from careful, planned experiments, and sometimes it comes from unexpected accidents. In 1928, Alexander Fleming noticed that a mould had killed bacteria in a dish left in his laboratory, a chance observation that led to the discovery of penicillin.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            New tools often open up new discoveries. The telescope revealed moons around Jupiter and helped change ideas about the Solar System, while the microscope showed that living things are made of cells. More recently, powerful particle accelerators and space telescopes have allowed scientists to study things far too small or too distant to see directly.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Scientific ideas are also tested by other scientists, who repeat experiments and check results. When new evidence appears, accepted explanations can be refined or replaced, which is why science is often described as a process rather than a fixed list of facts.
+          </p>
+        </section>
+
+        {/* Added background section */}
+        <section
+          style={{
+            maxWidth: 760,
+            margin: '0 auto',
+            padding: '1.5rem 1rem 4rem',
+          }}
+        >
+          <h2>{"Making Sense of Science Questions"}</h2>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Science questions often test whether you understand an idea, not just whether you remember a term. If you know why something happens, such as why ice floats or why the sky looks blue, the answer is usually easier to recall and harder to confuse with a similar-sounding option.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Units and symbols can offer clues. A question mentioning volts is about electricity, one mentioning newtons is about force, and chemical symbols such as O, Fe or Na point to particular elements. Learning the meanings of common units and symbols can make unfamiliar questions less daunting.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Everyday experiences are useful memory hooks too. Cooking, weather, magnets on a fridge and the phases of the Moon all connect to scientific ideas. Linking a fact to something you have seen yourself makes it easier to remember later.
+          </p>
+        </section>
+
       </main>
     </>
   )

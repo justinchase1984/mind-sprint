@@ -46,11 +46,17 @@ export default function SampleQuestions({
                 <p style={{ margin: '0.4rem 0 0' }}>
                   <strong>Answer:</strong> {q.answer}. {q.explanation}
                 </p>
+                {q.detail && (
+                  <p style={{ margin: '0.4rem 0 0' }}>{q.detail}</p>
+                )}
               </details>
             ) : (
               <p style={{ margin: '0.3rem 0 0', color: '#444' }}>
                 <strong>Answer:</strong> {q.answer}. {q.explanation}
               </p>
+            )}
+            {variant !== 'reveal' && q.detail && (
+              <p style={{ margin: '0.3rem 0 0', color: '#444' }}>{q.detail}</p>
             )}
           </li>
         ))}

@@ -582,6 +582,91 @@ export default function PopCultureQuizPage() {
             </Link>
           </div>
         </section>
+        {/* Added background section */}
+        <section
+          style={{
+            maxWidth: 760,
+            margin: '0 auto',
+            padding: '1.5rem 1rem',
+          }}
+        >
+          <h2>{"From Music Hall to Streaming: How Entertainment Spread"}</h2>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Popular entertainment has always followed new technology. In the 19th century, music halls and travelling shows brought songs and comedy to large audiences. The arrival of cinema at the end of that century, followed by radio in the 1920s and television in the decades after the Second World War, allowed the same performances to reach millions of people at once.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Recorded music went through a similar journey, from wax cylinders and vinyl records to cassette tapes, CDs and streaming. Each format changed how people discovered and shared songs, and each era produced its own stars, dance crazes and fashion.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Today, films, series, music and games travel across borders almost instantly, so pop culture fans in different countries often know the same characters and hits. Streaming services, social media and international competitions such as Eurovision have made entertainment more global than ever.
+          </p>
+        </section>
+
+        {/* Added background section */}
+        <section
+          style={{
+            maxWidth: 760,
+            margin: '0 auto',
+            padding: '1.5rem 1rem 4rem',
+          }}
+        >
+          <h2>{"Keeping Up With Pop Culture Trivia"}</h2>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Pop culture covers many decades, so it helps to notice connections across time. A remake, a cover version or a tribute often points back to an older film or song, and learning about the original can fill in gaps from eras you did not grow up with.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Pay attention to the people behind the entertainment as well as the stars on screen. Directors, songwriters, animators and producers often work on many well-known projects, so recognising a name can help you link several questions together.
+          </p>
+
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Because trends move quickly, it is easy to know recent hits well but forget older classics, or the other way round. Chatting with friends or family from different generations is a fun way to swap knowledge and discover entertainment you might otherwise miss.
+          </p>
+        
+          <p
+            style={{
+              color: '#555',
+              lineHeight: 1.8,
+            }}
+          >
+            Animated films, comic books and video games are a big part of pop culture too, and characters from these worlds often cross over into films, merchandise and theme parks, which gives fans even more to remember.
+          </p>
+        </section>
+
       </main>
     </>
   )
