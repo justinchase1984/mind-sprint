@@ -85,6 +85,13 @@ export default function PuzzlePage({
   const [autoAdvance, setAutoAdvance] =
     useState(false)
 
+  // True while the player has just
+  // answered this question here, so the
+  // Continue button does not flash while
+  // the answer is still being saved.
+  const [answeredHere, setAnsweredHere] =
+    useState(false)
+
   // Identifies the question currently on
   // screen, so a late result from an
   // earlier question cannot change it.
@@ -188,6 +195,7 @@ export default function PuzzlePage({
       sessionStorage.getItem(key)
 
     setAutoAdvance(false)
+    setAnsweredHere(false)
     setCorrectAnswer(null)
     setIsCorrect(null)
     setFact(null)
@@ -629,6 +637,7 @@ export default function PuzzlePage({
 
     setSelected(answer)
     setLocked(true)
+    setAnsweredHere(true)
 
     // Ask for the result straight away,
     // while the answer is also recorded.
@@ -1497,7 +1506,8 @@ export default function PuzzlePage({
               )}
 
             {answerProcessed &&
-              !autoAdvance && (
+              !autoAdvance &&
+              !answeredHere && (
                 <button
                   onClick={() =>
                     router.push(
