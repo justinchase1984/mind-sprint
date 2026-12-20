@@ -221,7 +221,7 @@ export default function Contact() {
 
         <p>
           Mind Sprint runs a weekly promotional prize draw. Eligible players can
-          earn entries by completing different daily challenges.
+          earn entries by scoring at least 8 out of 10 on different daily challenges.
         </p>
 
         <p>

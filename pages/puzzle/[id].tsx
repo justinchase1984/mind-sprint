@@ -1,6 +1,6 @@
 import Head from 'next/head'
 import { useRouter } from 'next/router'
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import type { GetServerSideProps } from 'next'
 import { getStreaks, saveStreaks } from '../../lib/streak'
@@ -322,6 +322,16 @@ export default function PuzzlePage({
 
     if (!savedEmail) return
 
+    // Only a score of 8/10 or higher earns a prize entry.
+    const score = parseInt(
+      sessionStorage.getItem(
+        'dailyCorrect'
+      ) || '0',
+      10
+    )
+
+    if (!(score >= 8)) return
+
     claimPrizeEntry(savedEmail)
   }, [isResults, challengeIndex])
 
@@ -383,6 +393,35 @@ export default function PuzzlePage({
     )
   }
 
+  // Start the challenge attempt while the
+  // player is reading the question, so a
+  // click doesn't have to wait for it.
+  const pendingAttempt =
+    useRef<Promise<string | null> | null>(
+      null
+    )
+
+  useEffect(() => {
+    if (isResults || !router.isReady) {
+      return
+    }
+
+    const storageKey =
+      `mindSprintAttempt:${challengeIndex}`
+
+    if (sessionStorage.getItem(storageKey)) {
+      return
+    }
+
+    if (!pendingAttempt.current) {
+      pendingAttempt.current =
+        getOrStartAttempt().finally(() => {
+          pendingAttempt.current = null
+        })
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [challengeIndex, isResults, router.isReady])
+
   async function getOrStartAttempt():
     Promise<string | null> {
     const storageKey =
@@ -395,6 +434,10 @@ export default function PuzzlePage({
 
     if (existingAttempt) {
       return existingAttempt
+    }
+
+    if (pendingAttempt.current) {
+      return pendingAttempt.current
     }
 
     try {
@@ -956,7 +999,62 @@ export default function PuzzlePage({
                     fontSize: 14,
                   }}
                 >
-                  Weekly Prize Draw — complete different challenges to earn up to 9 entries each week.
+                  Weekly Prize Draw — score 8 out of 10 or higher on different challenges to earn up to 9 entries each week.
+                </p>
+
+                <p
+                  style={{
+                    marginTop: 0,
+                    marginBottom: 0,
+                    fontSize: 12,
+                    color: '#777',
+                  }}
+                >
+                  18+ ·{' '}
+                  <Link
+                    href="/weekly-prize-draw-terms"
+                    legacyBehavior
+                  >
+                    <a
+                      style={{
+                        color: '#666',
+                        textDecoration:
+                          'underline',
+                      }}
+                    >
+                      Prize Draw Terms
+                    </a>
+                  </Link>
+                </p>
+              </div>
+            ) : resultScore === null ? null
+            : !(resultScore >= 8) ? (
+              <div
+                style={{
+                  marginTop: '2rem',
+                  maxWidth: 400,
+                  marginInline: 'auto',
+                }}
+              >
+                <p
+                  style={{
+                    marginBottom: 5,
+                    fontSize: 17,
+                    fontWeight: 600,
+                  }}
+                >
+                  🎁 Weekly Prize Draw
+                </p>
+
+                <p
+                  style={{
+                    marginTop: 0,
+                    marginBottom: 10,
+                    color: '#666',
+                    fontSize: 14,
+                  }}
+                >
+                  Score 8 out of 10 or higher to claim a prize entry for this challenge.
                 </p>
 
                 <p
@@ -1342,7 +1440,7 @@ export default function PuzzlePage({
                 {isCorrect === null
                   ? answerProcessed
                     ? 'We couldn’t check that answer right now.'
-                    : 'Checking…'
+                    : null
                   : isCorrect
                   ? 'Correct ✅'
                   : 'Incorrect ❌'}

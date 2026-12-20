@@ -25,6 +25,9 @@ type AttemptState = {
   lastAnswerAt?: string
   fastAnswerGaps?: number
   completedAt?: string
+  // Number of correct answers recorded by the server.
+  // Used by /api/entry: only 8/10 or higher earns a prize entry.
+  correctCount?: number
 }
 
 async function redisCommand<T = any>(
@@ -363,6 +366,14 @@ export default async function handler(
 
       state.lastAnswerAt =
         new Date(nowMs).toISOString()
+
+      if (
+        (grading as { correct?: boolean })
+          .correct === true
+      ) {
+        state.correctCount =
+          (state.correctCount || 0) + 1
+      }
 
       state.nextQuestion =
         question + 1

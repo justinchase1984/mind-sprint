@@ -524,7 +524,7 @@ export default function HowItWorks() {
           }}
         >
           Mind Sprint runs a weekly promotional prize draw. Eligible players can
-  choose to enter by providing an email address after completing a challenge.
+  choose to enter by providing an email address after scoring at least 8 out of 10 on a challenge.
         </p>
 
         <p
@@ -532,8 +532,8 @@ export default function HowItWorks() {
             color: '#555',
           }}
         >
-          Each <strong>different challenge</strong> completed during the weekly
-          draw period earns <strong>1 entry</strong>. Because there are 9 challenges, the maximum is{' '} <strong>9 entries per week</strong>.
+          Each <strong>different challenge</strong> finished with a score of <strong>at least 8 out of 10</strong> during the weekly
+          draw period earns <strong>1 entry</strong>. A score of 7 out of 10 or lower does not earn an entry. Because there are 9 challenges, the maximum is{' '} <strong>9 entries per week</strong>.
         </p>
 
         <p
@@ -541,7 +541,7 @@ export default function HowItWorks() {
             color: '#555',
           }}
         >
-          Replaying the same challenge during the same weekly draw does not create another entry for that challenge, and your score does not change the number of entries you receive.
+          Replaying the same challenge during the same weekly draw does not create another entry for that challenge, and a higher score does not earn more than 1 entry for that challenge.
         </p>
 
         <p
@@ -645,7 +645,7 @@ export default function HowItWorks() {
           </li>
 
           <li>
-            Complete different challenges if you want to build up more weekly draw entries.
+            Score 8 out of 10 or higher on different challenges if you want to build up more weekly draw entries.
           </li>
 
           <li>

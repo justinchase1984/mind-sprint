@@ -446,12 +446,12 @@ export default function About() {
 
         <p>
           Mind Sprint runs a weekly promotional prize draw. Eligible players can
-  earn entries by completing different daily challenges.
+  earn entries by scoring at least 8 out of 10 on different daily challenges.
         </p>
 
         <p>
           Eligible players can earn one entry for each different Mind Sprint
-          challenge they complete during the applicable weekly entry period, up
+          challenge they finish with a score of at least 8 out of 10 during the applicable weekly entry period, up
           to the weekly limit described in the prize draw terms.
         </p>
 

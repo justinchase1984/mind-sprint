@@ -255,8 +255,9 @@ export default function FAQ() {
         </p>
 
         <p>
-          Your score determines whether you pass the challenge, but it does not
-          increase the number of weekly prize draw entries you receive.
+          Your score determines whether you pass the challenge. You need at
+          least 8 out of 10 to earn a weekly prize draw entry, and a higher
+          score does not earn more than 1 entry.
         </p>
 
         <h2
@@ -537,7 +538,7 @@ export default function FAQ() {
 
         <p>
           Mind Sprint runs a weekly promotional prize draw. Eligible players can
-          earn up to 9 entries each week by completing different challenges.
+          earn up to 9 entries each week by scoring at least 8 out of 10 on different challenges.
         </p>
 
         <p>
@@ -559,8 +560,8 @@ export default function FAQ() {
 
         <p>
           Each{' '}
-          <strong>different challenge</strong> you complete during the weekly
-          draw period earns <strong>1 entry</strong>.
+          <strong>different challenge</strong> you finish with a score of <strong>at least 8 out of 10</strong> during the weekly
+          draw period earns <strong>1 entry</strong>. A score of 7 out of 10 or lower does not earn an entry.
         </p>
 
         <p>
@@ -590,8 +591,9 @@ export default function FAQ() {
         </h2>
 
         <p>
-          No. Your score does not increase the number of entries you receive.
-          Completing an eligible different challenge earns one entry.
+          Yes. You need a score of at least 8 out of 10 on a challenge to earn
+          its entry. A higher score does not earn more than 1 entry for that
+          challenge.
         </p>
 
         <h2

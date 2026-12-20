@@ -1144,9 +1144,9 @@ export default function Home() {
                 '1rem auto 0',
             }}
           >
-            Entries are now open. Complete each different daily challenge during
-            the weekly draw period to earn 1 entry, up to a maximum of 9 entries
-            each week.
+            Entries are now open. Score 8 out of 10 or higher on each different
+            daily challenge during the weekly draw period to earn 1 entry, up to
+            a maximum of 9 entries each week.
           </p>
 
           <p
