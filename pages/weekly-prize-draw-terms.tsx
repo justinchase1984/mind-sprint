@@ -284,13 +284,15 @@ export default function WeeklyPrizeDrawTerms() {
 
         <p>
           To enter, an eligible player must provide a valid email address and
-          complete eligible Mind Sprint challenges during the applicable weekly
-          entry period.
+          score at least 8 out of 10 on eligible Mind Sprint challenges during
+          the applicable weekly entry period.
         </p>
 
         <p>
-          Each <strong>different challenge</strong> completed during the week
-          earns <strong>1 entry</strong> into that week&apos;s draw.
+          Each <strong>different challenge</strong> finished with a score of{' '}
+          <strong>at least 8 out of 10</strong> during the week earns{' '}
+          <strong>1 entry</strong> into that week&apos;s draw. A score of 7 out
+          of 10 or lower does not earn an entry.
         </p>
 
         <p>
@@ -304,8 +306,8 @@ export default function WeeklyPrizeDrawTerms() {
         </p>
 
         <p>
-          A player&apos;s score does not increase the number of prize draw
-          entries earned.
+          A higher score does not earn more entries. Each different challenge
+          can earn at most 1 entry.
         </p>
 
         <h2

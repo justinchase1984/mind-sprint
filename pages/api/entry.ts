@@ -9,6 +9,7 @@ import {
 
 const PRIZE_DRAW_LIVE = true
 const MAX_CHALLENGE = 9
+const MIN_ENTRY_SCORE = 8
 const CLAIM_TTL_SECONDS = 2 * 24 * 60 * 60
 
 type AttemptState = {
@@ -20,6 +21,7 @@ type AttemptState = {
   lastAnswerAt?: string
   fastAnswerGaps?: number
   completedAt?: string
+  correctCount?: number
 }
 
 async function redisCommand<T = any>(
@@ -212,6 +214,29 @@ export default async function handler(
         success: false,
         error:
           'Challenge has not been completed',
+      })
+    }
+
+    /*
+      STEP 2a:
+      Only a score of 8/10 or higher earns
+      a prize entry. The score comes from
+      the answers the server recorded for
+      this attempt, never from the browser.
+      Attempts started before scores were
+      recorded have no correctCount and do
+      not qualify.
+    */
+    const correctCount =
+      typeof attempt.correctCount === 'number'
+        ? attempt.correctCount
+        : -1
+
+    if (correctCount < MIN_ENTRY_SCORE) {
+      return res.status(403).json({
+        success: false,
+        error:
+          'A score of 8 out of 10 or higher is needed to claim a prize entry',
       })
     }
 
