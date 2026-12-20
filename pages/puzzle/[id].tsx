@@ -85,6 +85,13 @@ export default function PuzzlePage({
   const [autoAdvance, setAutoAdvance] =
     useState(false)
 
+  // Identifies the question currently on
+  // screen, so a late result from an
+  // earlier question cannot change it.
+  const questionOnScreen = useRef('')
+  questionOnScreen.current =
+    `${challengeIndex}:${idNum}`
+
   const [hasJoined, setHasJoined] =
     useState(false)
 
@@ -623,10 +630,34 @@ export default function PuzzlePage({
     setSelected(answer)
     setLocked(true)
 
-    const grading =
+    // Ask for the result straight away,
+    // while the answer is also recorded.
+    // This only shows the colour sooner.
+    const askedFor =
+      `${challengeIndex}:${idNum}`
+
+    const quickGrading = checkAnswer(answer)
+      .then((quick) => {
+        if (
+          quick &&
+          questionOnScreen.current === askedFor
+        ) {
+          setIsCorrect(quick.correct)
+          setCorrectAnswer(quick.correctAnswer)
+          setFact(quick.fact)
+          setAnswerProcessed(true)
+        }
+        return quick
+      })
+      .catch(() => null)
+
+    const recorded =
       await recordAttemptAnswer(
         answer
       )
+
+    const grading =
+      recorded || (await quickGrading)
 
     const correct =
       grading?.correct === true
@@ -646,6 +677,9 @@ export default function PuzzlePage({
     )
 
     setAnswerProcessed(true)
+    // Move on only after the answer has
+    // been recorded, so the next answer
+    // is not sent out of order.
     setAutoAdvance(true)
   }
 
