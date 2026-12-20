@@ -1301,21 +1301,28 @@ export default function PuzzlePage({
                       ? 'default'
                       : 'pointer',
                     background:
+                      answerProcessed &&
                       locked &&
                       opt ===
                         correctAnswer
                         ? '#4caf50'
-                        : locked &&
+                        : answerProcessed &&
+                          locked &&
+                          isCorrect ===
+                            false &&
                           opt ===
                             selected
                         ? '#f44336'
                         : '#fff',
                     color:
+                      answerProcessed &&
                       locked &&
                       (opt ===
                         correctAnswer ||
-                        opt ===
-                          selected)
+                        (isCorrect ===
+                          false &&
+                          opt ===
+                            selected))
                         ? '#fff'
                         : '#000',
                   }}
