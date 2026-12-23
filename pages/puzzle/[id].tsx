@@ -95,6 +95,12 @@ export default function PuzzlePage({
   // Identifies the question currently on
   // screen, so a late result from an
   // earlier question cannot change it.
+  // When the player tapped their answer, and when its
+  // colour first appeared, so the next question comes
+  // about 1 second after the tap.
+  const answeredAt = useRef<number | null>(null)
+  const colourShownAt = useRef<number | null>(null)
+
   const questionOnScreen = useRef('')
   questionOnScreen.current =
     `${challengeIndex}:${idNum}`
@@ -275,11 +281,29 @@ export default function PuzzlePage({
       return
     }
 
+    // Aim for about 1 second from the tap to the next
+    // question, but keep the colour on screen for at
+    // least 500 ms if saving the answer was slow.
+    const now = Date.now()
+    const sinceTap =
+      answeredAt.current === null
+        ? 0
+        : now - answeredAt.current
+    const sinceColour =
+      colourShownAt.current === null
+        ? 0
+        : now - colourShownAt.current
+    const wait = Math.max(
+      0,
+      1000 - sinceTap,
+      500 - sinceColour
+    )
+
     const timer = window.setTimeout(() => {
       router.push(
         `/puzzle/${idNum + 1}?challenge=${challengeIndex}`
       )
-    }, 1500)
+    }, wait)
 
     return () => {
       window.clearTimeout(timer)
@@ -539,6 +563,44 @@ export default function PuzzlePage({
   ): Promise<AnswerGrading | null> {
     try {
       const res = await fetch(
+        '/api/check',
+        {
+          method: 'POST',
+          headers: {
+            'Content-Type':
+              'application/json',
+          },
+          body: JSON.stringify({
+            action: 'check',
+            challenge:
+              challengeIndex,
+            question: idNum,
+            answer,
+            servedAt,
+          }),
+        }
+      )
+
+      const data = await res
+        .json()
+        .catch(() => null)
+
+      const quick = readGrading(data)
+
+      if (quick) {
+        return quick
+      }
+    } catch (error) {
+      console.error(
+        'Unable to check answer:',
+        error
+      )
+    }
+
+    // If the quick check is unavailable,
+    // use the original check instead.
+    try {
+      const res = await fetch(
         '/api/attempt',
         {
           method: 'POST',
@@ -638,6 +700,8 @@ export default function PuzzlePage({
     setSelected(answer)
     setLocked(true)
     setAnsweredHere(true)
+    answeredAt.current = Date.now()
+    colourShownAt.current = null
 
     // Ask for the result straight away,
     // while the answer is also recorded.
@@ -654,6 +718,9 @@ export default function PuzzlePage({
           setIsCorrect(quick.correct)
           setCorrectAnswer(quick.correctAnswer)
           setFact(quick.fact)
+          if (colourShownAt.current === null) {
+            colourShownAt.current = Date.now()
+          }
           setAnswerProcessed(true)
         }
         return quick
@@ -685,6 +752,9 @@ export default function PuzzlePage({
       grading
     )
 
+    if (colourShownAt.current === null) {
+      colourShownAt.current = Date.now()
+    }
     setAnswerProcessed(true)
     // Move on only after the answer has
     // been recorded, so the next answer
