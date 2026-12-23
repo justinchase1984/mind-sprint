@@ -9,19 +9,21 @@ import type { NextApiRequest } from 'next'
 */
 
 /*
-  The game auto-advances 1.5 seconds after each answer is saved,
-  so 10 questions take a real player at least ~13.5 seconds plus
-  reading and tapping time. 10 seconds is comfortably below what
+  The game moves on about 1 second after each answer is tapped,
+  so 10 questions take a real player at least ~9 seconds plus
+  reading and tapping time. 6 seconds is comfortably below what
   any real player can achieve, but stops instant scripted runs.
 */
-export const MIN_COMPLETION_MS = 10_000
+export const MIN_COMPLETION_MS = 6_000
 
 /*
-  A real player can't send two answers less than ~1.5 seconds
-  apart (the auto-advance delay). Gaps under 1 second are counted;
+  The game moves on about 1 second after each answer is tapped.
+  A fast player who taps straight away can therefore send two
+  answers a little over 1 second apart, and less if one save was
+  slow and the next was quick. Gaps under 0.25 seconds are counted;
   a handful are tolerated in case of clock jitter between servers.
 */
-export const MIN_ANSWER_GAP_MS = 1_000
+export const MIN_ANSWER_GAP_MS = 250
 export const MAX_FAST_ANSWER_GAPS = 2
 
 /*
