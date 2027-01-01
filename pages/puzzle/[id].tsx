@@ -117,9 +117,6 @@ export default function PuzzlePage({
   const [joinError, setJoinError] =
     useState('')
 
-  const [marketingConsent, setMarketingConsent] =
-    useState(false)
-
   const [marketingNotice, setMarketingNotice] =
     useState('')
 
@@ -886,63 +883,6 @@ export default function PuzzlePage({
       setHasJoined(true)
       setEmail('')
 
-      if (marketingConsent) {
-        try {
-          const subscribeRes =
-            await fetch(
-              '/api/subscribe',
-              {
-                method: 'POST',
-                headers: {
-                  'Content-Type':
-                    'application/json',
-                },
-                body: JSON.stringify({
-                  email:
-                    cleanEmail,
-                  marketingConsent:
-                    true,
-                }),
-              }
-            )
-
-          const subscribeData =
-            await subscribeRes
-              .json()
-              .catch(() => ({
-                success: false,
-              }))
-
-          if (
-            subscribeData.success
-          ) {
-            localStorage.setItem(
-              'mindSprintMarketingConsent',
-              'true'
-            )
-          } else {
-            console.error(
-              'Marketing signup error:',
-              subscribeData
-            )
-
-            setMarketingNotice(
-              'Your prize entry is saved, but email updates could not be enabled.'
-            )
-          }
-        } catch (error) {
-          console.error(
-            'Marketing signup error:',
-            error
-          )
-
-          setMarketingNotice(
-            'Your prize entry is saved, but email updates could not be enabled.'
-          )
-        }
-      }
-
-      setMarketingConsent(false)
     } catch (error) {
       console.error(
         'Entry error:',
@@ -1262,37 +1202,35 @@ export default function PuzzlePage({
                     }}
                   />
 
-                  <label
+                  <p
                     style={{
-                      display: 'flex',
-                      alignItems: 'center',
-                      gap: 8,
-                      textAlign: 'left',
-                      marginTop: 12,
+                      marginTop: 8,
+                      marginBottom: 0,
                       fontSize: 13,
                       color: '#555',
-                      cursor: 'pointer',
+                      textAlign: 'left',
                     }}
                   >
-                    <input
-                      type="checkbox"
-                      checked={
-                        marketingConsent
-                      }
-                      disabled={
-                        isJoining
-                      }
-                      onChange={(e) =>
-                        setMarketingConsent(
-                          e.target.checked
-                        )
-                      }
-                    />
+                    By entering, you&apos;ll get Mind Sprint emails.{' '}
+                    <Link
+                      href="/privacy"
+                      legacyBehavior
+                    >
+                      <a
+                        style={{
+                          color: '#555',
+                          textDecoration:
+                            'underline',
+                          whiteSpace:
+                            'nowrap',
+                        }}
+                      >
+                        Unsubscribe anytime
+                      </a>
+                    </Link>
+                    .
+                  </p>
 
-                    <span>
-                      Send me weekly prize draw reminders & new Mind Sprint challenges (optional)
-                    </span>
-                  </label>
 
                   <button
                     type="submit"

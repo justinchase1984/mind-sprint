@@ -389,14 +389,15 @@ export default function Terms() {
         </h2>
 
         <p>
-          You do not need to subscribe to ongoing Mind Sprint marketing emails
-          to play Mind Sprint or participate in an eligible weekly prize draw.
+          You do not need to provide an email address to play Mind Sprint.
         </p>
 
         <p>
-          Optional Mind Sprint email updates require a separate choice to
-          subscribe and can be unsubscribed from using the link included in
-          those emails.
+          If you enter the weekly prize draw, your email address is added to
+          the Mind Sprint email list, and you will receive Mind Sprint emails
+          such as weekly prize draw reminders and new challenges. You can
+          unsubscribe at any time using the unsubscribe link included in any
+          Mind Sprint email.
         </p>
 
         <p>

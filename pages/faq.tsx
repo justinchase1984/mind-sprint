@@ -675,12 +675,15 @@ export default function FAQ() {
             marginTop: '2rem',
           }}
         >
-          Do I have to receive marketing emails to enter?
+          Will I receive Mind Sprint emails if I enter the prize draw?
         </h2>
 
         <p>
-          No. Ongoing Mind Sprint emails are optional and separate from weekly
-          prize draw participation.
+          Yes. When you enter the weekly prize draw, your email address is
+          added to the Mind Sprint email list, and you&apos;ll receive Mind
+          Sprint emails such as weekly prize draw reminders and new
+          challenges. You can unsubscribe at any time using the unsubscribe
+          link in any Mind Sprint email.
         </p>
 
         <p>

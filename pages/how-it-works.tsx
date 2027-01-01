@@ -607,7 +607,7 @@ export default function HowItWorks() {
             color: '#555',
           }}
         >
-          Ongoing Mind Sprint email updates are separate and optional.
+          When you enter the weekly prize draw, you&apos;ll also join the Mind Sprint email list for weekly prize draw reminders and new challenges. You can unsubscribe at any time using the unsubscribe link in any Mind Sprint email.
         </p>
 
         <p>

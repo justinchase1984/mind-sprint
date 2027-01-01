@@ -6,6 +6,11 @@ import {
   getClientIp,
   isSaneEmail,
 } from '../../lib/abuse'
+import {
+  ENTRY_CONSENT_TEXT,
+  ENTRY_CONSENT_VERSION,
+  subscribeToMindSprintPlayers,
+} from '../../lib/aweber'
 
 const PRIZE_DRAW_LIVE = true
 const MAX_CHALLENGE = 9
@@ -397,6 +402,41 @@ export default async function handler(
           playerEntriesKey,
         ])
       )
+
+    /*
+      Every successful prize entry joins the
+      "Mind Sprint Players" email list. The
+      entry form shows a notice saying so.
+      A problem with AWeber must never stop
+      or fail the prize entry, so any error
+      is only logged.
+    */
+    try {
+      const subscribeResult =
+        await subscribeToMindSprintPlayers(
+          email,
+          {
+            consentVersion:
+              ENTRY_CONSENT_VERSION,
+            consentText:
+              ENTRY_CONSENT_TEXT,
+            source:
+              'Mind Sprint prize draw entry',
+          }
+        )
+
+      if (!subscribeResult.ok) {
+        console.error(
+          'Mind Sprint entry list signup failed (entry still saved):',
+          subscribeResult.error
+        )
+      }
+    } catch (subscribeError) {
+      console.error(
+        'Mind Sprint entry list signup error (entry still saved):',
+        subscribeError
+      )
+    }
 
     return res.status(200).json({
       success: true,
