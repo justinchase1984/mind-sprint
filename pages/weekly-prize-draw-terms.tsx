@@ -324,8 +324,9 @@ export default function WeeklyPrizeDrawTerms() {
         </p>
 
         <p>
-          A participant does not need to subscribe to optional Mind Sprint
-          marketing emails to participate in an eligible weekly draw.
+          Entering the weekly prize draw adds the participant to the Mind
+          Sprint email list. This is not a purchase or payment, and it does
+          not affect a participant&apos;s chances of winning.
         </p>
 
         <p>
@@ -538,8 +539,11 @@ export default function WeeklyPrizeDrawTerms() {
         </p>
 
         <p>
-          Optional Mind Sprint marketing emails are separate from prize draw
-          participation and are subject to separate consent where required.
+          When a participant enters the weekly prize draw, their email address
+          is added to the Mind Sprint email list. People on this list receive
+          Mind Sprint emails such as weekly prize draw reminders and new
+          challenges. A participant can unsubscribe at any time using the
+          unsubscribe link included in any Mind Sprint email.
         </p>
 
         <p>

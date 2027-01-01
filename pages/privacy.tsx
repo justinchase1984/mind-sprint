@@ -34,7 +34,7 @@ const structuredData = {
       url: PAGE_URL,
       name: 'Privacy Policy | Mind Sprint',
       description:
-        'Learn how Mind Sprint collects, uses and protects information relating to gameplay, analytics, prize draw entries, advertising and optional email updates.',
+        'Learn how Mind Sprint collects, uses and protects information relating to gameplay, analytics, prize draw entries, advertising and email updates.',
       isPartOf: {
         '@id':
           'https://www.dailymindsprint.com/#website',
@@ -58,7 +58,7 @@ export default function Privacy() {
 
         <meta
           name="description"
-          content="Learn how Mind Sprint collects, uses and protects information relating to gameplay, analytics, prize draw entries, advertising and optional email updates."
+          content="Learn how Mind Sprint collects, uses and protects information relating to gameplay, analytics, prize draw entries, advertising and email updates."
         />
 
         <meta
@@ -148,7 +148,7 @@ export default function Privacy() {
           This Privacy Policy explains how Mind Sprint collects, uses and
           handles information when you visit{' '}
           <strong>dailymindsprint.com</strong>, play Mind Sprint challenges,
-          choose to participate in a weekly prize draw, subscribe to optional
+          choose to participate in a weekly prize draw, receive Mind Sprint
           email updates, view advertising or contact us.
         </p>
 
@@ -300,16 +300,18 @@ export default function Privacy() {
         </p>
 
         <h3>
-          Optional email updates
+          Email updates
         </h3>
 
         <p>
-          Mind Sprint email updates are separate from prize draw participation.
+          When you enter the weekly prize draw, your email address is added to
+          the Mind Sprint email list. People on this list receive Mind Sprint
+          emails such as weekly prize draw reminders and new challenges. The
+          prize entry form tells you this before you claim an entry.
         </p>
 
         <p>
-          If you actively choose to receive Mind Sprint email updates, we may
-          record:
+          When your email address is added to the list, we may record:
         </p>
 
         <ul>
@@ -318,22 +320,22 @@ export default function Privacy() {
           </li>
 
           <li>
-            the date and time you gave consent;
+            the date and time your email address was added;
           </li>
 
           <li>
-            the wording of the consent you agreed to; and
+            the wording of the notice shown on the prize entry form; and
           </li>
 
           <li>
-            a consent version or other record used to document your choice.
+            a version or other record used to document that notice.
           </li>
         </ul>
 
         <p>
           Email subscribers are currently managed using AWeber. You can
-          unsubscribe from optional marketing emails at any time using the
-          unsubscribe link included in those emails.
+          unsubscribe from Mind Sprint emails at any time using the
+          unsubscribe link included in any Mind Sprint email.
         </p>
 
         <h3>
@@ -388,8 +390,8 @@ export default function Privacy() {
           </li>
 
           <li>
-            send optional Mind Sprint emails where you have chosen to receive
-            them;
+            send Mind Sprint emails, such as weekly prize draw reminders and
+            new challenges, to people who have entered the weekly prize draw;
           </li>
 
           <li>
@@ -494,19 +496,19 @@ export default function Privacy() {
         </h2>
 
         <p>
-          Mind Sprint currently uses <strong>AWeber</strong> to manage optional
-          email subscribers and deliver Mind Sprint email updates.
+          Mind Sprint currently uses <strong>AWeber</strong> to manage its
+          email list and deliver Mind Sprint email updates.
         </p>
 
         <p>
-          Your email address is only submitted to AWeber through the Mind
-          Sprint signup process when you actively choose the optional email
-          subscription.
+          When you enter the weekly prize draw, your email address is
+          submitted to AWeber and added to the Mind Sprint email list.
         </p>
 
         <p>
-          Prize draw participation itself does not require you to subscribe to
-          ongoing Mind Sprint marketing emails.
+          You will receive Mind Sprint emails such as weekly prize draw
+          reminders and new challenges. You can unsubscribe at any time using
+          the unsubscribe link included in any Mind Sprint email.
         </p>
 
         <h2
@@ -526,7 +528,7 @@ export default function Privacy() {
           This currently includes Redis-based storage provided through Upstash.
           Information stored may include challenge-attempt data, prize draw
           entries, email addresses associated with entries and records of
-          optional email consent.
+          the email list notice shown when entering.
         </p>
 
         <p>
@@ -746,12 +748,7 @@ export default function Privacy() {
           </li>
 
           <li>
-            choose separately whether to receive optional Mind Sprint email
-            updates;
-          </li>
-
-          <li>
-            unsubscribe from marketing emails using the email unsubscribe link;
+            unsubscribe from Mind Sprint emails at any time;
           </li>
 
           <li>
