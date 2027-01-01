@@ -107,6 +107,8 @@ export default function PuzzlePage({
 
   const [hasJoined, setHasJoined] =
     useState(false)
+  const [autoEntryNotice, setAutoEntryNotice] =
+    useState(false)
 
   const [email, setEmail] =
     useState('')
@@ -368,6 +370,7 @@ export default function PuzzlePage({
 
     if (!(score >= 8)) return
 
+    setAutoEntryNotice(true)
     claimPrizeEntry(savedEmail)
   }, [isResults, challengeIndex])
 
@@ -1358,6 +1361,37 @@ export default function PuzzlePage({
                     in this
                     week&apos;s draw
                   </p>
+                )}
+
+                {autoEntryNotice && (
+                    <p
+                      style={{
+                        marginTop: 8,
+                        marginBottom: 0,
+                        fontSize: 13,
+                        color: '#555',
+                        textAlign: 'center',
+                      }}
+                    >
+                      By entering, you&apos;ll get Mind Sprint emails.{' '}
+                      <Link
+                        href="/privacy"
+                        legacyBehavior
+                      >
+                        <a
+                          style={{
+                            color: '#555',
+                            textDecoration:
+                              'underline',
+                            whiteSpace:
+                              'nowrap',
+                          }}
+                        >
+                          Unsubscribe anytime
+                        </a>
+                      </Link>
+                      .
+                    </p>
                 )}
 
                 {marketingNotice && (
